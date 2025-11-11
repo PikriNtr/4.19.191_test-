@@ -1,0 +1,13 @@
+!<thin>
+//                                              178       `
+../../common/v1_1/camera_hw/regulator/regulator.o/
+../../common/v1_1/camera_hw/gpio/gpio.o/
+../../common/v1_1/camera_hw/mclk/mclk.o/
+imgsensor_cfg_table.o/
+imgsensor_pwr_seq.o/
+
+/0              0           0     0     644     6680      `
+/51             0           0     0     644     4200      `
+/92             0           0     0     644     5000      `
+/133            0           0     0     644     2704      `
+/156            0           0     0     644     4408      `

@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/debug_latch/lastbus/mt6781/built-in.a :=  rm -f drivers/misc/mediatek/debug_latch/lastbus/mt6781/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/debug_latch/lastbus/mt6781/built-in.a drivers/misc/mediatek/debug_latch/lastbus/mt6781/plat_lastbus.o

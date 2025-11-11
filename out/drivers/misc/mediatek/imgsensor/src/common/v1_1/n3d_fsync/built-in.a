@@ -1,0 +1,17 @@
+!<thin>
+//                                              130       `
+n3d.o/
+n3d_clk.o/
+n3d_hw.o/
+vsync_recorder.o/
+frame-sync/frame_sync.o/
+frame-sync/frame_sync_algo.o/
+frame-sync/frame_monitor.o/
+
+/0              0           0     0     644     17960     `
+/7              0           0     0     644     6312      `
+/18             0           0     0     644     3960      `
+/28             0           0     0     644     5176      `
+/46             0           0     0     644     17064     `
+/71             0           0     0     644     11744     `
+/101            0           0     0     644     4952      `

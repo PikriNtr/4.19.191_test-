@@ -1,0 +1,70 @@
+!<thin>
+//                                              446       `
+core.o/
+syscall.o/
+verifier.o/
+inode.o/
+helpers.o/
+tnum.o/
+bpf_iter.o/
+map_iter.o/
+task_iter.o/
+prog_iter.o/
+hashtab.o/
+arraymap.o/
+percpu_freelist.o/
+bpf_lru_list.o/
+lpm_trie.o/
+map_in_map.o/
+local_storage.o/
+queue_stack_maps.o/
+ringbuf.o/
+bpf_inode_storage.o/
+disasm.o/
+trampoline.o/
+btf.o/
+dispatcher.o/
+devmap.o/
+cpumap.o/
+bpf_local_storage.o/
+offload.o/
+net_namespace.o/
+stackmap.o/
+cgroup.o/
+reuseport_array.o/
+bpf_struct_ops.o/
+bpf_lsm.o/
+/0              0           0     0     644     71288     `
+/8              0           0     0     644     122128    `
+/19             0           0     0     644     160472    `
+/31             0           0     0     644     21872     `
+/40             0           0     0     644     17328     `
+/51             0           0     0     644     3856      `
+/59             0           0     0     644     14680     `
+/71             0           0     0     644     5312      `
+/83             0           0     0     644     9104      `
+/96             0           0     0     644     3968      `
+/109            0           0     0     644     41024     `
+/120            0           0     0     644     28440     `
+/132            0           0     0     644     4768      `
+/151            0           0     0     644     10624     `
+/167            0           0     0     644     5888      `
+/179            0           0     0     644     2144      `
+/193            0           0     0     644     13584     `
+/210            0           0     0     644     6272      `
+/230            0           0     0     644     8824      `
+/241            0           0     0     644     6064      `
+/262            0           0     0     644     15288     `
+/272            0           0     0     644     9848      `
+/286            0           0     0     644     91080     `
+/293            0           0     0     644     2424      `
+/307            0           0     0     644     18792     `
+/317            0           0     0     644     17832     `
+/327            0           0     0     644     8360      `
+/348            0           0     0     644     28200     `
+/359            0           0     0     644     12936     `
+/376            0           0     0     644     14456     `
+/388            0           0     0     644     61000     `
+/398            0           0     0     644     5832      `
+/417            0           0     0     644     13264     `
+/435            0           0     0     644     13728     `

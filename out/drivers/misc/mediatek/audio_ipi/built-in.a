@@ -1,0 +1,19 @@
+!<thin>
+//                                              306       `
+mt6785/audio_ipi_platform.o/
+common_v2/framework/audio_ringbuf.o/
+common_v2/framework/audio_ipi_dma.o/
+common_v2/framework/audio_ipi_driver.o/
+common_v2/framework/audio_ipi_queue.o/
+common_v2/framework/audio_messenger_ipi.o/
+common_v2/framework/audio_task_manager.o/
+common_v2/framework/adsp_ipi_queue.o/
+
+/0              0           0     0     644     5360      `
+/29             0           0     0     644     18448     `
+/66             0           0     0     644     43080     `
+/103            0           0     0     644     17720     `
+/143            0           0     0     644     34408     `
+/182            0           0     0     644     12456     `
+/225            0           0     0     644     1944      `
+/267            0           0     0     644     26112     `

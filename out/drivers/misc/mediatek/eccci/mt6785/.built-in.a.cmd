@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/eccci/mt6785/built-in.a :=  rm -f drivers/misc/mediatek/eccci/mt6785/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/eccci/mt6785/built-in.a drivers/misc/mediatek/eccci/mt6785/ccci_platform.o drivers/misc/mediatek/eccci/mt6785/ap_md_reg_dump_6781.o drivers/misc/mediatek/eccci/mt6785/md_sys1_platform.o

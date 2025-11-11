@@ -1,0 +1,33 @@
+!<thin>
+//                                              240       `
+ssmr/memory_ssmr.o/
+dev_mgr.o/
+entry.o/
+region_mgr.o/
+ssmr_mgr.o/
+peer_mgr.o/
+proc.o/
+alloc_api.o/
+mpu_vio_checker.o/
+tee_devices.o/
+tee_impl/tee_invoke.o/
+tee_impl/tee_ops.o/
+mtee_devices.o/
+mtee_impl/mtee_ops.o/
+mtee_impl/mtee_invoke.o/
+
+/0              0           0     0     644     30448     `
+/20             0           0     0     644     4256      `
+/31             0           0     0     644     8336      `
+/40             0           0     0     644     5904      `
+/54             0           0     0     644     2384      `
+/66             0           0     0     644     6952      `
+/78             0           0     0     644     12664     `
+/86             0           0     0     644     6128      `
+/99             0           0     0     644     2552      `
+/118            0           0     0     644     2904      `
+/133            0           0     0     644     1424      `
+/156            0           0     0     644     9376      `
+/176            0           0     0     644     3888      `
+/192            0           0     0     644     6552      `
+/214            0           0     0     644     3280      `

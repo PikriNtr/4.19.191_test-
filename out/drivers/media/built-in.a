@@ -1,0 +1,103 @@
+!<thin>
+//                                              1630      `
+media-device.o/
+media-devnode.o/
+media-entity.o/
+media-request.o/
+v4l2-core/v4l2-dev.o/
+v4l2-core/v4l2-ioctl.o/
+v4l2-core/v4l2-device.o/
+v4l2-core/v4l2-fh.o/
+v4l2-core/v4l2-event.o/
+v4l2-core/v4l2-ctrls.o/
+v4l2-core/v4l2-subdev.o/
+v4l2-core/v4l2-clk.o/
+v4l2-core/v4l2-async.o/
+v4l2-core/v4l2-compat-ioctl32.o/
+v4l2-core/v4l2-trace.o/
+v4l2-core/v4l2-mc.o/
+v4l2-core/v4l2-common.o/
+v4l2-core/v4l2-dv-timings.o/
+v4l2-core/v4l2-mem2mem.o/
+common/videobuf2/videobuf2-core.o/
+common/videobuf2/vb2-trace.o/
+common/videobuf2/videobuf2-v4l2.o/
+common/videobuf2/videobuf2-memops.o/
+common/videobuf2/videobuf2-vmalloc.o/
+common/videobuf2/videobuf2-dma-contig.o/
+common/videobuf2/videobuf2-dma-sg.o/
+platform/mtk-vcu/mtk_vcu.o/
+platform/mtk-vcu/mtk_vcodec_mem.o/
+platform/mtk-vcodec/mtk_vcodec_dec_drv.o/
+platform/mtk-vcodec/vdec_drv_if.o/
+platform/mtk-vcodec/mtk_vcodec_dec.o/
+platform/mtk-vcodec/mt6781/mtk_vcodec_dec_pm.o/
+platform/mtk-vcodec/vdec/vdec_common_if.o/
+platform/mtk-vcodec/vdec/vdec_log_if.o/
+platform/mtk-vcodec/vdec_vcu_if.o/
+platform/mtk-vcodec/mtk_vcodec_enc.o/
+platform/mtk-vcodec/mtk_vcodec_enc_drv.o/
+platform/mtk-vcodec/mt6781/mtk_vcodec_enc_pm.o/
+platform/mtk-vcodec/venc_drv_if.o/
+platform/mtk-vcodec/venc/venc_common_if.o/
+platform/mtk-vcodec/venc/venc_log_if.o/
+platform/mtk-vcodec/venc_vcu_if.o/
+platform/mtk-vcodec/mt6781/mtk_vcodec_intr.o/
+platform/mtk-vcodec/mtk_vcodec_util.o/
+platform/mtk-vcodec/mt6781/vcodec_dvfs.o/
+platform/mtk-vcodec/mt6781/vcodec_bw.o/
+platform/mtk-jpeg/mtk_jpeg_core.o/
+platform/mtk-jpeg/mtk_jpeg_enc_hw.o/
+platform/mtk-jpeg/mtk_jpeg_dec_hw.o/
+platform/mtk-jpeg/mtk_jpeg_dec_parse.o/
+
+/0              0           0     0     644     26592     `
+/16             0           0     0     644     10016     `
+/33             0           0     0     644     38608     `
+/49             0           0     0     644     18176     `
+/66             0           0     0     644     46096     `
+/88             0           0     0     644     92880     `
+/112            0           0     0     644     13024     `
+/137            0           0     0     644     11216     `
+/158            0           0     0     644     17176     `
+/182            0           0     0     644     135512    `
+/206            0           0     0     644     13600     `
+/231            0           0     0     644     17608     `
+/253            0           0     0     644     16584     `
+/277            0           0     0     644     200360    `
+/310            0           0     0     644     37984     `
+/334            0           0     0     644     10176     `
+/355            0           0     0     644     21376     `
+/380            0           0     0     644     38896     `
+/409            0           0     0     644     52752     `
+/435            0           0     0     644     76176     `
+/470            0           0     0     644     13704     `
+/500            0           0     0     644     48384     `
+/535            0           0     0     644     4896      `
+/572            0           0     0     644     11608     `
+/610            0           0     0     644     19200     `
+/651            0           0     0     644     19336     `
+/688            0           0     0     644     105408    `
+/716            0           0     0     644     10064     `
+/751            0           0     0     644     24656     `
+/793            0           0     0     644     8656      `
+/828            0           0     0     644     77696     `
+/866            0           0     0     644     29936     `
+/914            0           0     0     644     15248     `
+/957            0           0     0     644     2008      `
+/997            0           0     0     644     24520     `
+/1032           0           0     0     644     83072     `
+/1070           0           0     0     644     22752     `
+/1112           0           0     0     644     14560     `
+/1160           0           0     0     644     9688      `
+/1195           0           0     0     644     13376     `
+/1238           0           0     0     644     2016      `
+/1278           0           0     0     644     16128     `
+/1313           0           0     0     644     17024     `
+/1359           0           0     0     644     26104     `
+/1398           0           0     0     644     7552      `
+/1440           0           0     0     644     1480      `
+/1480           0           0     0     644     48944     `
+/1515           0           0     0     644     4576      `
+/1552           0           0     0     644     5088      `
+/1589           0           0     0     644     1688      `

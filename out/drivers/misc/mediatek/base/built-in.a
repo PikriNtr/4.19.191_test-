@@ -1,0 +1,110 @@
+!<thin>
+//                                              2104      `
+power/leakage_table_v2/mtk_static_power.o/
+power/leakage_table_v2/mtk_static_power_mt6781.o/
+power/cpufreq_v1/src/v2/mtk_cpufreq_main.o/
+power/cpufreq_v1/src/v2/mtk_cpufreq_interface.o/
+power/cpufreq_v1/src/v2/mtk_cpufreq_api.o/
+power/cpufreq_v1/src/v2/mtk_cpufreq_debug.o/
+power/cpufreq_v1/src/v2/mtk_cpufreq_hybrid.o/
+power/cpufreq_v1/src/mach/mt6781/mtk_cpufreq_platform.o/
+power/eem_v2/mt6781/mtk_eem.o/
+power/eem_v2/mt6781/mtk_eem_platform.o/
+power/eem_v2/mt6781/mtk_eem_internal.o/
+power/eem_v2/mt6781/mtk_eem_api.o/
+power/upower_v2/mtk_unified_power.o/
+power/upower_v2/mtk_unified_power_internal.o/
+power/upower_v2/mtk_unified_power_api.o/
+power/upower_v2/mtk_unified_power_mt6781.o/
+power/ppm_v3/src/mtk_ppm_main.o/
+power/ppm_v3/src/mtk_ppm_interface.o/
+power/ppm_v3/src/mtk_ppm_api.o/
+power/ppm_v3/src/mtk_ppm_profile.o/
+power/ppm_v3/src/mtk_ppm_ipi.o/
+power/ppm_v3/src/mtk_ppm_cpi.o/
+power/ppm_v3/src/mtk_ppm_policy_dlpt.o/
+power/ppm_v3/src/mtk_ppm_policy_sys_boost.o/
+power/ppm_v3/src/mtk_ppm_policy_ptpod.o/
+power/ppm_v3/src/mtk_ppm_policy_pwr_thro.o/
+power/ppm_v3/src/mtk_ppm_policy_thermal.o/
+power/ppm_v3/src/mtk_ppm_policy_lcm_off.o/
+power/ppm_v3/src/mtk_ppm_policy_hard_user_limit.o/
+power/ppm_v3/src/mtk_ppm_policy_user_limit.o/
+power/ppm_v3/src/mtk_ppm_policy_force_limit.o/
+power/ppm_v3/src/mtk_ppm_policy_ut.o/
+power/ppm_v3/src/mach/mt6785/mtk_ppm_platform.o/
+power/ppm_v3/src/mach/mt6785/mtk_ppm_power_data.o/
+power/ppm_v3/src/mach/mt6785/mtk_ppm_cobra_algo.o/
+power/dcm_v1/mt6781/mtk_dcm_autogen.o/
+power/dcm_v1/mt6781/mtk_dcm_internal.o/
+power/dcm_v1/mtk_dcm.o/
+power/clkbuf_v1/mtk_clkbuf_ctl.o/
+power/clkbuf_v1/mt6768/mtk_clkbuf_hw.o/
+power/pbm_v4/mtk_pbm.o/
+power/mdpm_v2/mtk_mdpm_common.o/
+power/mdpm_v2/mt6781/mtk_mdpm_platform.o/
+power/cpuhotplug/mtk_cpuhp_core.o/
+power/cpuhotplug/mtk_cpuhp_ppm.o/
+power/cpuhotplug/mtk_cpuhp_platform.o/
+power/cm_mgr_v1/mtk_cm_mgr.o/
+power/cm_mgr_v1/mt6781/mtk_cm_mgr_platform.o/
+power/qos/mtk_qos_ipi_v2.o/
+power/qos/mtk_qos_main.o/
+power/qos/mtk_qos_bound.o/
+power/qos/mtk_qos_sram.o/
+power/qos/mtk_qos_sysfs.o/
+power/qos/mtk_qos_share.o/
+/0              0           0     0     644     46088     `
+/43             0           0     0     644     3488      `
+/93             0           0     0     644     32056     `
+/137            0           0     0     644     34992     `
+/186            0           0     0     644     28584     `
+/229            0           0     0     644     1200      `
+/274            0           0     0     644     47768     `
+/320            0           0     0     644     19184     `
+/377            0           0     0     644     96608     `
+/408            0           0     0     644     7304      `
+/448            0           0     0     644     18312     `
+/488            0           0     0     644     712       `
+/523            0           0     0     644     10840     `
+/560            0           0     0     644     1072      `
+/606            0           0     0     644     8992      `
+/647            0           0     0     644     18600     `
+/691            0           0     0     644     44568     `
+/724            0           0     0     644     26392     `
+/762            0           0     0     644     3936      `
+/794            0           0     0     644     9432      `
+/830            0           0     0     644     864       `
+/862            0           0     0     644     24280     `
+/894            0           0     0     644     14024     `
+/934            0           0     0     644     25424     `
+/979            0           0     0     644     10968     `
+/1020           0           0     0     644     15192     `
+/1064           0           0     0     644     15144     `
+/1107           0           0     0     644     11960     `
+/1150           0           0     0     644     20952     `
+/1201           0           0     0     644     25616     `
+/1247           0           0     0     644     13080     `
+/1294           0           0     0     644     14288     `
+/1332           0           0     0     644     10520     `
+/1381           0           0     0     644     2392      `
+/1432           0           0     0     644     24768     `
+/1483           0           0     0     644     13512     `
+/1522           0           0     0     644     14272     `
+/1562           0           0     0     644     19216     `
+/1586           0           0     0     644     6048      `
+/1620           0           0     0     644     45128     `
+/1660           0           0     0     644     32816     `
+/1684           0           0     0     644     9448      `
+/1717           0           0     0     644     18208     `
+/1759           0           0     0     644     5400      `
+/1794           0           0     0     644     5416      `
+/1828           0           0     0     644     1448      `
+/1867           0           0     0     644     56584     `
+/1897           0           0     0     644     41896     `
+/1943           0           0     0     644     5400      `
+/1971           0           0     0     644     4632      `
+/1997           0           0     0     644     12208     `
+/2024           0           0     0     644     3872      `
+/2050           0           0     0     644     4880      `
+/2077           0           0     0     644     3048      `

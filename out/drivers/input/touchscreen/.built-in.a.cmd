@@ -1,0 +1,1 @@
+cmd_drivers/input/touchscreen/built-in.a :=  rm -f drivers/input/touchscreen/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/input/touchscreen/built-in.a drivers/input/touchscreen/of_touchscreen.o drivers/input/touchscreen/wt_tp_grip_area.o drivers/input/touchscreen/wt_tp_palm.o drivers/input/touchscreen/xiaomi/built-in.a drivers/input/touchscreen/goodix_gtx8/built-in.a

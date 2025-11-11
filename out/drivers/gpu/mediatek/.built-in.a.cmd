@@ -1,0 +1,1 @@
+cmd_drivers/gpu/mediatek/built-in.a :=  rm -f drivers/gpu/mediatek/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/gpu/mediatek/built-in.a drivers/gpu/mediatek/hal/built-in.a drivers/gpu/mediatek/gpufreq/built-in.a drivers/gpu/mediatek/ged/built-in.a drivers/gpu/mediatek/gpu_bm/built-in.a drivers/gpu/mediatek/gpu_mali/mali_valhall/mali-r32p1/drivers/gpu/arm/midgard/built-in.a

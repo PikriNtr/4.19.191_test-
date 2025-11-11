@@ -1,0 +1,41 @@
+!<thin>
+//                                              546       `
+src/mtk_ppm_main.o/
+src/mtk_ppm_interface.o/
+src/mtk_ppm_api.o/
+src/mtk_ppm_profile.o/
+src/mtk_ppm_ipi.o/
+src/mtk_ppm_cpi.o/
+src/mtk_ppm_policy_dlpt.o/
+src/mtk_ppm_policy_sys_boost.o/
+src/mtk_ppm_policy_ptpod.o/
+src/mtk_ppm_policy_pwr_thro.o/
+src/mtk_ppm_policy_thermal.o/
+src/mtk_ppm_policy_lcm_off.o/
+src/mtk_ppm_policy_hard_user_limit.o/
+src/mtk_ppm_policy_user_limit.o/
+src/mtk_ppm_policy_force_limit.o/
+src/mtk_ppm_policy_ut.o/
+src/mach/mt6785/mtk_ppm_platform.o/
+src/mach/mt6785/mtk_ppm_power_data.o/
+src/mach/mt6785/mtk_ppm_cobra_algo.o/
+
+/0              0           0     0     644     44568     `
+/20             0           0     0     644     26392     `
+/45             0           0     0     644     3936      `
+/64             0           0     0     644     9432      `
+/87             0           0     0     644     864       `
+/106            0           0     0     644     24280     `
+/125            0           0     0     644     14024     `
+/152            0           0     0     644     25424     `
+/184            0           0     0     644     10968     `
+/212            0           0     0     644     15192     `
+/243            0           0     0     644     15144     `
+/273            0           0     0     644     11960     `
+/303            0           0     0     644     20952     `
+/341            0           0     0     644     25616     `
+/374            0           0     0     644     13080     `
+/408            0           0     0     644     14288     `
+/433            0           0     0     644     10520     `
+/469            0           0     0     644     2392      `
+/507            0           0     0     644     24768     `

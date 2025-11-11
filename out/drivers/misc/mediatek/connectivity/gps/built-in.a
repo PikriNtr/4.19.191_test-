@@ -1,0 +1,12 @@
+!<thin>
+//                                              90        `
+stp_chrdev_gps.o/
+stp_chrdev_gps2.o/
+lna_ctrl/src/gps_lna_drv.o/
+gps_emi.o/
+fw_log_gps.o/
+/0              0           0     0     644     37064     `
+/18             0           0     0     644     23704     `
+/37             0           0     0     644     13744     `
+/65             0           0     0     644     12720     `
+/76             0           0     0     644     8840      `

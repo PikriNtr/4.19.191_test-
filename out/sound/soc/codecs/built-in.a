@@ -1,0 +1,17 @@
+!<thin>
+//                                              132       `
+richtek_spm_cls.o/
+mt6358.o/
+mt6660.o/
+aw87xxx/aw87xxx.o/
+aw87xxx/aw87xxx_monitor.o/
+aw87xxx/aw_bin_parse.o/
+aw87xxx/awinic_dsp.o/
+
+/0              0           0     0     644     21648     `
+/19             0           0     0     644     192000    `
+/29             0           0     0     644     26256     `
+/39             0           0     0     644     47616     `
+/58             0           0     0     644     14416     `
+/85             0           0     0     644     12992     `
+/109            0           0     0     644     6200      `

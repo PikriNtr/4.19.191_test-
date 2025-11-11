@@ -1,0 +1,61 @@
+!<thin>
+//                                              782       `
+common/upmu.o/
+common/upmu_regulator.o/
+common/upmu_debugfs.o/
+common/upmu_initial_setting.o/
+common/upmu_lbat_service.o/
+mt6358/v1/pmic_ipi_v2.o/
+mt6358/v1/mt6366_gauge.o/
+mt6358/v1/pmic.o/
+mt6358/v1/pmic_common.o/
+mt6358/v1/pmic_debugfs.o/
+mt6358/v1/pmic_irq.o/
+mt6358/v1/pmic_initial_setting.o/
+mt6358/v1/pmic_api.o/
+mt6358/v1/pmic_auxadc.o/
+mt6358/v1/regulator_codegen.o/
+mt6358/v1/pmic_lp_api.o/
+mt6358/v1/pmic_efuse.o/
+mt6358/v1/pmic_throttling_dlpt.o/
+mt6370/v1/mt6370_pmu_i2c.o/
+mt6370/v1/mt6370_pmu_regmap.o/
+mt6370/v1/mt6370_pmu_irq.o/
+mt6370/v1/mt6370_pmu_subdevs.o/
+mt6370/v1/mt6370_pmu_core.o/
+mt6370/v1/mt6370_pmu_ldo.o/
+mt6370/v1/mt6370_pmu_dsv.o/
+mt6370/v1/mt6370_pmu_dsv_debugfs.o/
+mt6370/v1/mt6370_pmu_fled.o/
+mt6370/v1/mt6370_pmu_bled.o/
+mtk_battery_adc_intf.o/
+
+/0              0           0     0     644     28488     `
+/15             0           0     0     644     15432     `
+/40             0           0     0     644     6864      `
+/63             0           0     0     644     2048      `
+/94             0           0     0     644     16680     `
+/122            0           0     0     644     2432      `
+/147            0           0     0     644     79496     `
+/173            0           0     0     644     7912      `
+/191            0           0     0     644     66264     `
+/216            0           0     0     644     9560      `
+/242            0           0     0     644     6824      `
+/264            0           0     0     644     10056     `
+/298            0           0     0     644     1003064   `
+/320            0           0     0     644     25344     `
+/345            0           0     0     644     197592    `
+/376            0           0     0     644     6560      `
+/401            0           0     0     644     2088      `
+/425            0           0     0     644     46776     `
+/459            0           0     0     644     16288     `
+/487            0           0     0     644     40248     `
+/518            0           0     0     644     19856     `
+/546            0           0     0     644     7016      `
+/578            0           0     0     644     10352     `
+/607            0           0     0     644     9736      `
+/635            0           0     0     644     15640     `
+/663            0           0     0     644     5688      `
+/699            0           0     0     644     22208     `
+/728            0           0     0     644     16936     `
+/757            0           0     0     644     5696      `

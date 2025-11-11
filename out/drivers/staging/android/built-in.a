@@ -1,0 +1,40 @@
+!<thin>
+//                                              430       `
+ashmem.o/
+alarm-dev.o/
+debug_kinfo.o/
+mtk_ion/ion.o/
+mtk_ion/ion-ioctl.o/
+mtk_ion/ion_heap.o/
+mtk_ion/ion_page_pool.o/
+mtk_ion/ion_system_heap.o/
+mtk_ion/ion_carveout_heap.o/
+mtk_ion/ion_chunk_heap.o/
+mtk_ion/ion_cma_heap.o/
+mtk_ion/compat_ion.o/
+mtk_ion/mtk/ion_drv.o/
+mtk_ion/mtk/ion_mm_heap.o/
+mtk_ion/mtk/ion_fb_heap.o/
+mtk_ion/mtk/ion_sec_heap.o/
+mtk_ion/mtk/ion_profile.o/
+mtk_ion/mtk/ion_history.o/
+mtk_ion/mtk/ion_comm.o/
+/0              0           0     0     644     17472     `
+/10             0           0     0     644     18048     `
+/23             0           0     0     644     9032      `
+/38             0           0     0     644     82144     `
+/53             0           0     0     644     5864      `
+/74             0           0     0     644     14344     `
+/94             0           0     0     644     7656      `
+/119            0           0     0     644     12432     `
+/146            0           0     0     644     5096      `
+/175            0           0     0     644     4624      `
+/201            0           0     0     644     4888      `
+/225            0           0     0     644     172960    `
+/247            0           0     0     644     26800     `
+/270            0           0     0     644     59192     `
+/297            0           0     0     644     9536      `
+/324            0           0     0     644     22376     `
+/352            0           0     0     644     3648      `
+/379            0           0     0     644     17688     `
+/406            0           0     0     644     5984      `

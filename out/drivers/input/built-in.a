@@ -1,0 +1,52 @@
+!<thin>
+//                                              698       `
+input.o/
+input-compat.o/
+input-mt.o/
+ff-core.o/
+ff-memless.o/
+input-leds.o/
+evdev.o/
+keyboard/mediatek/kpd.o/
+keyboard/mediatek/mt6781/hal_kpd.o/
+joystick/xpad.o/
+touchscreen/of_touchscreen.o/
+touchscreen/wt_tp_grip_area.o/
+touchscreen/wt_tp_palm.o/
+touchscreen/xiaomi/xiaomi_touch.o/
+touchscreen/goodix_gtx8/goodix_ts_i2c.o/
+touchscreen/goodix_gtx8/goodix_ts_core.o/
+touchscreen/goodix_gtx8/goodix_cfg_bin.o/
+touchscreen/goodix_gtx8/goodix_gtx8_update.o/
+touchscreen/goodix_gtx8/goodix_ts_test.o/
+touchscreen/goodix_gtx8/goodix_ts_tools.o/
+touchscreen/goodix_gtx8/goodix_ts_gesture.o/
+misc/uinput.o/
+fingerprint/fpc/mtk_spi.o/
+fingerprint/goodix/gf_spi_tee.o/
+fingerprint/goodix/gf_spi_factory.o/
+/0              0           0     0     644     74776     `
+/9              0           0     0     644     5496      `
+/25             0           0     0     644     12968     `
+/37             0           0     0     644     9320      `
+/48             0           0     0     644     9912      `
+/62             0           0     0     644     6680      `
+/76             0           0     0     644     34560     `
+/85             0           0     0     644     14960     `
+/110            0           0     0     644     6648      `
+/146            0           0     0     644     40896     `
+/163            0           0     0     644     6776      `
+/193            0           0     0     644     11560     `
+/224            0           0     0     644     11480     `
+/250            0           0     0     644     16312     `
+/285            0           0     0     644     56536     `
+/326            0           0     0     644     88488     `
+/368            0           0     0     644     19592     `
+/410            0           0     0     644     39496     `
+/456            0           0     0     644     109872    `
+/498            0           0     0     644     20880     `
+/541            0           0     0     644     15336     `
+/586            0           0     0     644     26064     `
+/601            0           0     0     644     18112     `
+/628            0           0     0     644     60624     `
+/661            0           0     0     644     712       `

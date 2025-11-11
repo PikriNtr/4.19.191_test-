@@ -1,0 +1,3 @@
+kernel/drivers/gpu/drm/panel/panel-truly-ft8756-vdo.ko
+kernel/drivers/gpu/drm/panel/dsi_k6t_38_0c_0a_dsc_vdo.ko
+kernel/drivers/gpu/drm/panel/virtual_dsi_vdo_default.ko

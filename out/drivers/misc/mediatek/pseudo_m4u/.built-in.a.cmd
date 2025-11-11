@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/pseudo_m4u/built-in.a :=  rm -f drivers/misc/mediatek/pseudo_m4u/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/pseudo_m4u/built-in.a drivers/misc/mediatek/pseudo_m4u/pseudo_m4u_v2.o drivers/misc/mediatek/pseudo_m4u/pseudo_m4u_debug.o drivers/misc/mediatek/pseudo_m4u/pseudo_m4u_sec.o drivers/misc/mediatek/pseudo_m4u/pseudo_m4u_gz_sec.o

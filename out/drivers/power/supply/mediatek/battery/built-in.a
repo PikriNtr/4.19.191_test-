@@ -1,0 +1,17 @@
+!<thin>
+//                                              138       `
+mtk_battery.o/
+mtk_power_misc.o/
+mtk_gauge_coulomb_service.o/
+mtk_gauge_class.o/
+mtk_battery_recovery.o/
+mtk_battery_core.o/
+bq27z561.o/
+
+/0              0           0     0     644     163328    `
+/15             0           0     0     644     15824     `
+/33             0           0     0     644     10344     `
+/62             0           0     0     644     19120     `
+/81             0           0     0     644     84496     `
+/105            0           0     0     644     371808    `
+/125            0           0     0     644     47712     `

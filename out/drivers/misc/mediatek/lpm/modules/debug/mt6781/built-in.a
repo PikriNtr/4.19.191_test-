@@ -1,0 +1,39 @@
+!<thin>
+//                                              390       `
+mt6781_dbg.o/
+mt6781_dbg_lpm_fs.o/
+mt6781_dbg_lpm_rc_fs.o/
+mt6781_dbg_spm_fs.o/
+mt6781_logger.o/
+mt6781_lpm_trace_event.o/
+mtk_cpupm_dbg.o/
+mtk_cpuidle_status.o/
+mtk_cpuidle_cpc.o/
+mtk_idle_procfs.o/
+mtk_idle_procfs_state.o/
+mtk_idle_procfs_cpc.o/
+mtk_idle_procfs_profile.o/
+mtk_idle_procfs_control.o/
+mt6781_power_gs_compare.o/
+mtk_power_gs_6366_array.o/
+mtk_dcm_array.o/
+mtk_cg_array.o/
+
+/0              0           0     0     644     2928      `
+/14             0           0     0     644     5224      `
+/35             0           0     0     644     14632     `
+/59             0           0     0     644     18944     `
+/80             0           0     0     644     32448     `
+/97             0           0     0     644     5424      `
+/123            0           0     0     644     6064      `
+/140            0           0     0     644     17704     `
+/162            0           0     0     644     6576      `
+/181            0           0     0     644     9240      `
+/200            0           0     0     644     12592     `
+/225            0           0     0     644     7224      `
+/248            0           0     0     644     9256      `
+/275            0           0     0     644     17584     `
+/302            0           0     0     644     3520      `
+/329            0           0     0     644     6528      `
+/356            0           0     0     644     4448      `
+/373            0           0     0     644     4472      `

@@ -1,0 +1,76 @@
+!<thin>
+//                                              544       `
+dummy.o/
+ifb.o/
+mii.o/
+Space.o/
+loopback.o/
+phy/mdio-boardinfo.o/
+phy/phy.o/
+phy/phy-c45.o/
+phy/phy-core.o/
+phy/phy_device.o/
+phy/mdio_bus.o/
+phy/mdio_device.o/
+phy/swphy.o/
+phy/fixed_phy.o/
+tun.o/
+veth.o/
+ppp/ppp_generic.o/
+ppp/ppp_async.o/
+ppp/bsd_comp.o/
+ppp/ppp_deflate.o/
+ppp/ppp_mppe.o/
+ppp/ppp_synctty.o/
+ppp/pppox.o/
+ppp/pppoe.o/
+ppp/pptp.o/
+slip/slhc.o/
+usb/r8152.o/
+usb/asix_devices.o/
+usb/asix_common.o/
+usb/ax88172a.o/
+usb/ax88179_178a.o/
+usb/cdc_ether.o/
+usb/net1080.o/
+usb/cdc_subset.o/
+usb/zaurus.o/
+usb/usbnet.o/
+usb/cdc_ncm.o/
+/0              0           0     0     644     9752      `
+/9              0           0     0     644     10912     `
+/16             0           0     0     644     14240     `
+/23             0           0     0     644     2424      `
+/32             0           0     0     644     8408      `
+/44             0           0     0     644     4648      `
+/66             0           0     0     644     33528     `
+/77             0           0     0     644     15752     `
+/92             0           0     0     644     17656     `
+/108            0           0     0     644     66536     `
+/126            0           0     0     644     35816     `
+/142            0           0     0     644     10216     `
+/161            0           0     0     644     4480      `
+/174            0           0     0     644     12032     `
+/191            0           0     0     644     76976     `
+/198            0           0     0     644     30840     `
+/206            0           0     0     644     76184     `
+/225            0           0     0     644     29328     `
+/242            0           0     0     644     8536      `
+/258            0           0     0     644     9160      `
+/277            0           0     0     644     12568     `
+/293            0           0     0     644     27392     `
+/312            0           0     0     644     10424     `
+/325            0           0     0     644     27056     `
+/338            0           0     0     644     18992     `
+/350            0           0     0     644     10792     `
+/363            0           0     0     644     129864    `
+/376            0           0     0     644     29840     `
+/396            0           0     0     644     21544     `
+/415            0           0     0     644     10392     `
+/431            0           0     0     644     42864     `
+/451            0           0     0     644     15776     `
+/468            0           0     0     644     7216      `
+/483            0           0     0     644     5304      `
+/501            0           0     0     644     7528      `
+/515            0           0     0     644     73256     `
+/529            0           0     0     644     44784     `

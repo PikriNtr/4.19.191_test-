@@ -1,0 +1,13 @@
+!<thin>
+//                                              98        `
+mtk_lpm_platform.o/
+mtk_lpm_irqremain.o/
+mtk_lpm_resource_ctrl.o/
+mtk_lpm_rc.o/
+mtk_lpm_trace.o/
+
+/0              0           0     0     644     2384      `
+/20             0           0     0     644     10336     `
+/41             0           0     0     644     2032      `
+/66             0           0     0     644     2072      `
+/80             0           0     0     644     3152      `

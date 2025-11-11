@@ -1,0 +1,22 @@
+!<thin>
+//                                              142       `
+iommu.o/
+iommu-traces.o/
+iommu-sysfs.o/
+dma-iommu.o/
+io-pgtable.o/
+io-pgtable-arm-v7s.o/
+iova.o/
+of_iommu.o/
+mtk_iommu_v2.o/
+mtk_iommu_ext.o/
+/0              0           0     0     644     72240     `
+/9              0           0     0     644     45352     `
+/25             0           0     0     644     7896      `
+/40             0           0     0     644     29776     `
+/53             0           0     0     644     6784      `
+/67             0           0     0     644     22952     `
+/89             0           0     0     644     35160     `
+/97             0           0     0     644     5152      `
+/109            0           0     0     644     129808    `
+/125            0           0     0     644     33216     `

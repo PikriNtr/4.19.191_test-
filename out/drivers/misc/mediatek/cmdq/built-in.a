@@ -1,0 +1,17 @@
+!<thin>
+//                                              178       `
+mailbox/cmdq_sec_mtee.o/
+mailbox/cmdq-sec-helper.o/
+mailbox/cmdq-sec-mailbox.o/
+mailbox/cmdq-test.o/
+mailbox/cmdq-util.o/
+mailbox/mt6781/cmdq-platform.o/
+mailbox/cmdq-bw-mon.o/
+
+/0              0           0     0     644     10008     `
+/25             0           0     0     644     16800     `
+/52             0           0     0     644     55648     `
+/80             0           0     0     644     17440     `
+/101            0           0     0     644     17544     `
+/122            0           0     0     644     5512      `
+/154            0           0     0     644     8096      `

@@ -1,0 +1,1 @@
+cmd_sound/soc/mediatek/audio_dsp/v2/../mt6781/built-in.a :=  rm -f sound/soc/mediatek/audio_dsp/v2/../mt6781/built-in.a; aarch64-linux-gnu-ar rcSTPD sound/soc/mediatek/audio_dsp/v2/../mt6781/built-in.a sound/soc/mediatek/audio_dsp/v2/../mt6781/dsp-platform-mem-control.o

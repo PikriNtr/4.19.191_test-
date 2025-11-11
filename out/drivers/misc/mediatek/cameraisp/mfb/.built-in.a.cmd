@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/cameraisp/mfb/built-in.a :=  rm -f drivers/misc/mediatek/cameraisp/mfb/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/cameraisp/mfb/built-in.a drivers/misc/mediatek/cameraisp/mfb/camera_mfb_dummy.o drivers/misc/mediatek/cameraisp/mfb/isp_6s/engine_request.o drivers/misc/mediatek/cameraisp/mfb/isp_6s/camera_mfb.o

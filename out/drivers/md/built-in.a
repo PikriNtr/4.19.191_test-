@@ -1,0 +1,51 @@
+!<thin>
+//                                              328       `
+dm-uevent.o/
+dm.o/
+dm-table.o/
+dm-target.o/
+dm-linear.o/
+dm-stripe.o/
+dm-ioctl.o/
+dm-io.o/
+dm-kcopyd.o/
+dm-sysfs.o/
+dm-stats.o/
+dm-rq.o/
+dm-builtin.o/
+dm-bufio.o/
+dm-crypt.o/
+dm-default-key.o/
+dm-snap.o/
+dm-exception-store.o/
+dm-snap-transient.o/
+dm-snap-persistent.o/
+dm-verity-fec.o/
+dm-verity-target.o/
+dm-bow.o/
+dm-user.o/
+
+/0              0           0     0     644     7872      `
+/13            /0           0     0     644     80608     `
+/19             0           0     0     644     40776     `
+/31             0           0     0     644     7672      `
+/44             0           0     0     644     4376      `
+/57             0           0     0     644     8944      `
+/70             0           0     0     644     37144     `
+/82             0           0     0     644     13440     `
+/91             0           0     0     644     21192     `
+/104            0           0     0     644     4904      `
+/116            0           0     0     644     25784     `
+/128            0           0     0     644     20952     `
+/137            0           0     0     644     2224      `
+/151            0           0     0     644     64616     `
+/163            0           0     0     644     55000     `
+/175            0           0     0     644     11032     `
+/193            0           0     0     644     50816     `
+/204            0           0     0     644     11824     `
+/226            0           0     0     644     4112      `
+/247            0           0     0     644     14304     `
+/269            0           0     0     644     15064     `
+/286            0           0     0     644     28072     `
+/306            0           0     0     644     28560     `
+/316            0           0     0     644     17032     `

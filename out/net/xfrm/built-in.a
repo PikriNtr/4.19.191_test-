@@ -1,0 +1,29 @@
+!<thin>
+//                                              194       `
+xfrm_policy.o/
+xfrm_state.o/
+xfrm_hash.o/
+xfrm_input.o/
+xfrm_output.o/
+xfrm_sysctl.o/
+xfrm_replay.o/
+xfrm_device.o/
+xfrm_proc.o/
+xfrm_algo.o/
+xfrm_user.o/
+xfrm_ipcomp.o/
+xfrm_interface_core.o/
+
+/0              0           0     0     644     88744     `
+/15             0           0     0     644     104000    `
+/29             0           0     0     644     1264      `
+/42             0           0     0     644     25120     `
+/56             0           0     0     644     11488     `
+/71             0           0     0     644     2624      `
+/86             0           0     0     644     9760      `
+/101            0           0     0     644     1712      `
+/116            0           0     0     644     4584      `
+/129            0           0     0     644     22040     `
+/142            0           0     0     644     48640     `
+/155            0           0     0     644     13776     `
+/170            0           0     0     644     22064     `

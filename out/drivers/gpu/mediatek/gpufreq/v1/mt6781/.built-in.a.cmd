@@ -1,0 +1,1 @@
+cmd_drivers/gpu/mediatek/gpufreq/v1/mt6781/built-in.a :=  rm -f drivers/gpu/mediatek/gpufreq/v1/mt6781/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/gpu/mediatek/gpufreq/v1/mt6781/built-in.a drivers/gpu/mediatek/gpufreq/v1/mt6781/mtk_gpufreq_plat.o

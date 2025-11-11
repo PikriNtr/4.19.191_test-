@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/vdec_fmt/built-in.a :=  rm -f drivers/misc/mediatek/vdec_fmt/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/vdec_fmt/built-in.a drivers/misc/mediatek/vdec_fmt/vdec_fmt_driver.o drivers/misc/mediatek/vdec_fmt/mt6781/vdec_fmt_pm.o drivers/misc/mediatek/vdec_fmt/vdec_fmt_ion.o drivers/misc/mediatek/vdec_fmt/vdec_fmt_sync.o

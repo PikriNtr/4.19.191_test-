@@ -1,0 +1,29 @@
+!<thin>
+//                                              172       `
+port_cfg.o/
+port_char.o/
+port_ctlmsg.o/
+port_udc.o/
+port_misc.o/
+port_ipc.o/
+port_net.o/
+port_poller.o/
+port_proxy.o/
+port_rpc.o/
+port_smem.o/
+port_sysmsg.o/
+ccci_swtp.o/
+
+/0              0           0     0     644     51504     `
+/12             0           0     0     644     7280      `
+/25             0           0     0     644     2584      `
+/40             0           0     0     644     42768     `
+/52             0           0     0     644     8152      `
+/65             0           0     0     644     17464     `
+/77             0           0     0     644     12248     `
+/89             0           0     0     644     2256      `
+/104            0           0     0     644     64040     `
+/118            0           0     0     644     33072     `
+/130            0           0     0     644     36960     `
+/143            0           0     0     644     8272      `
+/158            0           0     0     644     14480     `

@@ -1,0 +1,1 @@
+cmd_drivers/gpu/drm/panel/built-in.a :=  rm -f drivers/gpu/drm/panel/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/gpu/drm/panel/built-in.a drivers/gpu/drm/panel/panel-truly-ft8756-vdo.o drivers/gpu/drm/panel/dsi_k6t_38_0c_0a_dsc_vdo.o drivers/gpu/drm/panel/virtual_dsi_vdo_default.o

@@ -1,0 +1,30 @@
+!<thin>
+//                                              308       `
+../common_v2/adsp_core.o/
+../common_v2/adsp_fs.o/
+../common_v2/adsp_semaphore.o/
+../common_v2/adsp_logger.o/
+../common_v2/adsp_feature_table.o/
+../common_v2/adsp_timesync.o/
+adsp_awake.o/
+adsp_clk.o/
+adsp_bus_monitor.o/
+adsp_reserved_mem.o/
+adsp_platform_driver.o/
+adsp_platform.o/
+adsp_ipi.o/
+adsp_excep.o/
+/0              0           0     0     644     13256     `
+/26             0           0     0     644     12336     `
+/50             0           0     0     644     3496      `
+/81             0           0     0     644     7768      `
+/109            0           0     0     644     10536     `
+/144            0           0     0     644     3752      `
+/174            0           0     0     644     4112      `
+/188            0           0     0     644     7816      `
+/200            0           0     0     644     4528      `
+/220            0           0     0     644     9832      `
+/241            0           0     0     644     18640     `
+/265            0           0     0     644     9096      `
+/282            0           0     0     644     11504     `
+/294            0           0     0     644     18848     `

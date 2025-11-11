@@ -1,0 +1,18 @@
+!<thin>
+//                                              126       `
+mboot_params.o/
+mrdump_control.o/
+mrdump_hw.o/
+mrdump_full.o/
+mrdump_mini.o/
+mrdump_panic.o/
+mrdump_helper.o/
+mrdump_arm64.o/
+/0              0           0     0     644     165872    `
+/16             0           0     0     644     4736      `
+/34             0           0     0     644     2376      `
+/47             0           0     0     644     4656      `
+/62             0           0     0     644     23032     `
+/77             0           0     0     644     11360     `
+/93             0           0     0     644     6592      `
+/110            0           0     0     644     840       `

@@ -1,0 +1,16 @@
+!<thin>
+//                                              94        `
+trusty.o/
+smcnr-table.o/
+trusty-irq.o/
+trusty-virtio.o/
+trusty-mem.o/
+trusty-ipc.o/
+gz-log.o/
+/0              0           0     0     644     39056     `
+/10             0           0     0     644     4704      `
+/25             0           0     0     644     17864     `
+/39             0           0     0     644     27448     `
+/56             0           0     0     644     1368      `
+/70             0           0     0     644     63792     `
+/84             0           0     0     644     18200     `

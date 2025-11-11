@@ -1,0 +1,32 @@
+!<thin>
+//                                              326       `
+gz_main.o/
+mtee_ut/gz_ut.o/
+mtee_ut/gz_chmem_ut.o/
+mtee_ut/gz_shmem_ut.o/
+mtee_ut/gz_vreg_ut.o/
+mtee-kree/tz_mmap.o/
+mtee-kree/tz_system.o/
+mtee-kree/kree_mem.o/
+gz-trusty/trusty.o/
+gz-trusty/smcnr-table.o/
+gz-trusty/trusty-irq.o/
+gz-trusty/trusty-virtio.o/
+gz-trusty/trusty-mem.o/
+gz-trusty/trusty-ipc.o/
+gz-trusty/gz-log.o/
+/0              0           0     0     644     28328     `
+/11             0           0     0     644     11200     `
+/28             0           0     0     644     16720     `
+/51             0           0     0     644     17416     `
+/74             0           0     0     644     1904      `
+/96             0           0     0     644     2480      `
+/117            0           0     0     644     39792     `
+/140            0           0     0     644     31624     `
+/162            0           0     0     644     39056     `
+/182            0           0     0     644     4704      `
+/207            0           0     0     644     17864     `
+/231            0           0     0     644     27448     `
+/258            0           0     0     644     1368      `
+/282            0           0     0     644     63792     `
+/306            0           0     0     644     18200     `

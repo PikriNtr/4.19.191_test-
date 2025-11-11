@@ -1,0 +1,16 @@
+!<thin>
+//                                              136       `
+audio_ringbuf.o/
+audio_ipi_dma.o/
+audio_ipi_driver.o/
+audio_ipi_queue.o/
+audio_messenger_ipi.o/
+audio_task_manager.o/
+adsp_ipi_queue.o/
+/0              0           0     0     644     18448     `
+/17             0           0     0     644     43080     `
+/34             0           0     0     644     17720     `
+/54             0           0     0     644     34408     `
+/73             0           0     0     644     12456     `
+/96             0           0     0     644     1944      `
+/118            0           0     0     644     26112     `

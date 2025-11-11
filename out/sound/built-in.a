@@ -1,0 +1,184 @@
+!<thin>
+//                                              2530      `
+sound_core.o/
+core/sound.o/
+core/init.o/
+core/memory.o/
+core/control.o/
+core/misc.o/
+core/device.o/
+core/info.o/
+core/ctljack.o/
+core/jack.o/
+core/hwdep.o/
+core/timer.o/
+core/pcm.o/
+core/pcm_native.o/
+core/pcm_lib.o/
+core/pcm_misc.o/
+core/pcm_memory.o/
+core/memalloc.o/
+core/pcm_timer.o/
+core/rawmidi.o/
+core/compress_offload.o/
+usb/card.o/
+usb/clock.o/
+usb/endpoint.o/
+usb/format.o/
+usb/helper.o/
+usb/mixer.o/
+usb/mixer_quirks.o/
+usb/mixer_scarlett.o/
+usb/mixer_us16x08.o/
+usb/pcm.o/
+usb/power.o/
+usb/proc.o/
+usb/quirks.o/
+usb/stream.o/
+usb/validate.o/
+usb/midi.o/
+soc/soc-core.o/
+soc/soc-dapm.o/
+soc/soc-jack.o/
+soc/soc-utils.o/
+soc/soc-pcm.o/
+soc/soc-io.o/
+soc/soc-devres.o/
+soc/soc-ops.o/
+soc/soc-compress.o/
+soc/codecs/richtek_spm_cls.o/
+soc/codecs/mt6358.o/
+soc/codecs/mt6660.o/
+soc/codecs/aw87xxx/aw87xxx.o/
+soc/codecs/aw87xxx/aw87xxx_monitor.o/
+soc/codecs/aw87xxx/aw_bin_parse.o/
+soc/codecs/aw87xxx/awinic_dsp.o/
+soc/mediatek/scp_ultra/audio_ipi/ultra_ipi.o/
+soc/mediatek/scp_ultra/mt6781/mtk-scp-ultra-platform-mem-control.o/
+soc/mediatek/scp_ultra/mtk-scp-ultra-common.o/
+soc/mediatek/scp_ultra/mtk-scp-ultra-pcm.o/
+soc/mediatek/scp_ultra/mtk-scp-ultra-mem-control.o/
+soc/mediatek/scp_ultra/mtk-scp-ultra_dump.o/
+soc/mediatek/scp_ultra/mtk-scp-ultra-platform-driver.o/
+soc/mediatek/audio_dsp/mt6781/dsp-platform-mem-control.o/
+soc/mediatek/audio_dsp/v2/audio_buf.o/
+soc/mediatek/audio_dsp/v2/mtk-dsp-dai.o/
+soc/mediatek/audio_dsp/v2/mtk-dsp-pcm.o/
+soc/mediatek/audio_dsp/v2/mtk-dsp-common.o/
+soc/mediatek/audio_dsp/v2/mtk-dsp-platform-driver.o/
+soc/mediatek/audio_dsp/v2/mtk-dsp-mem-control.o/
+soc/mediatek/common_int/mtk-auddrv-devtree-parser.o/
+soc/mediatek/common_int/mtk-soc-offload-common.o/
+soc/mediatek/common/mtk-mmap-ion.o/
+soc/mediatek/common/mtk-afe-platform-driver.o/
+soc/mediatek/common/mtk-afe-fe-dai.o/
+soc/mediatek/common/mtk-sram-manager.o/
+soc/mediatek/common/mtk-sp-pcm-ops.o/
+soc/mediatek/common/mtk-afe-debug.o/
+soc/mediatek/common/mtk-sp-spk-amp.o/
+soc/mediatek/common/mtk-usip.o/
+soc/mediatek/common/mtk-btcvsd.o/
+soc/mediatek/mt6781/mt6781-afe-pcm.o/
+soc/mediatek/mt6781/mt6781-afe-clk.o/
+soc/mediatek/mt6781/mt6781-afe-gpio.o/
+soc/mediatek/mt6781/mt6781-dai-adda.o/
+soc/mediatek/mt6781/mt6781-afe-control.o/
+soc/mediatek/mt6781/mt6781-dai-i2s.o/
+soc/mediatek/mt6781/mt6781-dai-hw-gain.o/
+soc/mediatek/mt6781/mt6781-dai-pcm.o/
+soc/mediatek/mt6781/mt6781-dai-src.o/
+soc/mediatek/mt6781/mt6781-dai-hostless.o/
+soc/mediatek/mt6781/mt6781-misc-control.o/
+soc/mediatek/mt6781/mt6781-mt6366.o/
+last.o/
+/0              0           0     0     644     4200      `
+/14             0           0     0     644     15576     `
+/28             0           0     0     644     34432     `
+/41             0           0     0     644     4184      `
+/56             0           0     0     644     71240     `
+/72             0           0     0     644     7720      `
+/85             0           0     0     644     6736      `
+/100            0           0     0     644     22536     `
+/113            0           0     0     644     2680      `
+/129            0           0     0     644     11672     `
+/142            0           0     0     644     26160     `
+/156            0           0     0     644     55856     `
+/170            0           0     0     644     37960     `
+/182            0           0     0     644     151488    `
+/201            0           0     0     644     60544     `
+/217            0           0     0     644     17288     `
+/234            0           0     0     644     14280     `
+/253            0           0     0     644     9504      `
+/270            0           0     0     644     3424      `
+/288            0           0     0     644     65800     `
+/304            0           0     0     644     21456     `
+/329            0           0     0     644     102280    `
+/341            0           0     0     644     10344     `
+/354            0           0     0     644     18104     `
+/370            0           0     0     644     8144      `
+/384            0           0     0     644     3832      `
+/398            0           0     0     644     71544     `
+/411            0           0     0     644     50896     `
+/431            0           0     0     644     18504     `
+/453            0           0     0     644     20808     `
+/474           /0           0     0     644     30120     `
+/485            0           0     0     644     2632      `
+/498            0           0     0     644     6192      `
+/510            0           0     0     644     18256     `
+/524            0           0     0     644     20528     `
+/538            0           0     0     644     3968      `
+/554            0           0     0     644     44360     `
+/566            0           0     0     644     140648    `
+/582            0           0     0     644     87632     `
+/598            0           0     0     644     19968     `
+/614            0           0     0     644     20832     `
+/631            0           0     0     644     46696     `
+/646            0           0     0     644     9728      `
+/660            0           0     0     644     4144      `
+/678            0           0     0     644     27648     `
+/693            0           0     0     644     16056     `
+/713            0           0     0     644     21648     `
+/743            0           0     0     644     192000    `
+/764            0           0     0     644     26256     `
+/785            0           0     0     644     47616     `
+/815            0           0     0     644     14416     `
+/853            0           0     0     644     12992     `
+/888            0           0     0     644     6200      `
+/921            0           0     0     644     3936      `
+/967            0           0     0     644     1504      `
+/1035           0           0     0     644     5464      `
+/1082           0           0     0     644     5440      `
+/1126           0           0     0     644     7056      `
+/1178           0           0     0     644     17960     `
+/1223           0           0     0     644     17824     `
+/1279           0           0     0     644     6136      `
+/1337           0           0     0     644     17352     `
+/1376           0           0     0     644     6544      `
+/1417           0           0     0     644     9560      `
+/1458           0           0     0     644     14440     `
+/1502           0           0     0     644     47680     `
+/1555           0           0     0     644     23016     `
+/1604           0           0     0     644     5736      `
+/1657           0           0     0     644     26712     `
+/1707           0           0     0     644     4832      `
+/1743           0           0     0     644     12328     `
+/1790           0           0     0     644     37056     `
+/1828           0           0     0     644     9672      `
+/1868           0           0     0     644     2744      `
+/1906           0           0     0     644     7160      `
+/1943           0           0     0     644     22928     `
+/1981           0           0     0     644     8696      `
+/2013           0           0     0     644     30512     `
+/2047           0           0     0     644     111936    `
+/2085           0           0     0     644     25944     `
+/2123           0           0     0     644     6400      `
+/2162           0           0     0     644     47376     `
+/2201           0           0     0     644     10840     `
+/2243           0           0     0     644     73104     `
+/2281           0           0     0     644     11440     `
+/2323           0           0     0     644     24000     `
+/2361           0           0     0     644     31944     `
+/2399           0           0     0     644     16608     `
+/2442           0           0     0     644     137064    `
+/2485           0           0     0     644     47288     `
+/2522           0           0     0     644     2144      `

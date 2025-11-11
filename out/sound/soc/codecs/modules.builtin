@@ -1,0 +1,7 @@
+kernel/sound/soc/codecs/snd-soc-mt6366.ko
+kernel/sound/soc/codecs/snd-soc-mt6660.ko
+kernel/sound/soc/codecs/snd-soc-mt6660.ko
+kernel/sound/soc/codecs/aw87xxx/aw87xxx.ko
+kernel/sound/soc/codecs/aw87xxx/aw87xxx_monitor.ko
+kernel/sound/soc/codecs/aw87xxx/aw_bin_parse.ko
+kernel/sound/soc/codecs/aw87xxx/awinic_dsp.ko

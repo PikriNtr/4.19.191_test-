@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/nfc/built-in.a :=  rm -f drivers/misc/mediatek/nfc/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/nfc/built-in.a drivers/misc/mediatek/nfc/st21nfc/built-in.a drivers/misc/mediatek/nfc/st54spi.o

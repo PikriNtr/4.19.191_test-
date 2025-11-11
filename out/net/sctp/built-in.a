@@ -1,0 +1,64 @@
+!<thin>
+//                                              390       `
+sm_statetable.o/
+sm_statefuns.o/
+sm_sideeffect.o/
+protocol.o/
+endpointola.o/
+associola.o/
+transport.o/
+chunk.o/
+sm_make_chunk.o/
+ulpevent.o/
+inqueue.o/
+outqueue.o/
+ulpqueue.o/
+tsnmap.o/
+bind_addr.o/
+socket.o/
+primitive.o/
+output.o/
+input.o/
+debug.o/
+stream.o/
+auth.o/
+offload.o/
+stream_sched.o/
+stream_sched_prio.o/
+stream_sched_rr.o/
+stream_interleave.o/
+proc.o/
+sysctl.o/
+ipv6.o/
+diag.o/
+/0              0           0     0     644     29544     `
+/17             0           0     0     644     127824    `
+/33             0           0     0     644     19016     `
+/50             0           0     0     644     29432     `
+/62             0           0     0     644     7152      `
+/77             0           0     0     644     20984     `
+/90             0           0     0     644     11496     `
+/103            0           0     0     644     5784      `
+/112            0           0     0     644     49104     `
+/129            0           0     0     644     17424     `
+/141            0           0     0     644     3336      `
+/152            0           0     0     644     18912     `
+/164            0           0     0     644     10856     `
+/176            0           0     0     644     3744      `
+/186            0           0     0     644     7016      `
+/199            0           0     0     644     195424    `
+/209            0           0     0     644     1824      `
+/222            0           0     0     644     10640     `
+/232            0           0     0     644     23472     `
+/241            0           0     0     644     5392      `
+/250            0           0     0     644     13976     `
+/260           /0           0     0     644     11592     `
+/268            0           0     0     644     3600      `
+/279            0           0     0     644     4784      `
+/295            0           0     0     644     5400      `
+/316            0           0     0     644     3544      `
+/335            0           0     0     644     14192     `
+/356           /0           0     0     644     11624     `
+/364            0           0     0     644     11904     `
+/374           /0           0     0     644     20216     `
+/382           /0           0     0     644     9008      `

@@ -1,0 +1,22 @@
+!<thin>
+//                                              202       `
+cm4/scp_feature_table.o/
+cm4/scp_awake.o/
+cm4/scp_dvfs.o/
+cm4/v01/scp_helper.o/
+cm4/v01/scp_excep.o/
+cm4/v01/scp_ipi.o/
+cm4/v01/scp_irq.o/
+cm4/v01/scp_logger.o/
+cm4/v01/scp_l1c.o/
+cm4/v01/scp_scpctl.o/
+/0              0           0     0     644     1712      `
+/25             0           0     0     644     9648      `
+/42             0           0     0     644     50664     `
+/58             0           0     0     644     78032     `
+/80             0           0     0     644     29144     `
+/101            0           0     0     644     14064     `
+/120            0           0     0     644     2856      `
+/139            0           0     0     644     20624     `
+/161            0           0     0     644     1008      `
+/180            0           0     0     644     2216      `

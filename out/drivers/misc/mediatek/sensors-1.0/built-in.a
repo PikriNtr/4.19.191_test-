@@ -1,0 +1,86 @@
+!<thin>
+//                                              1342      `
+sensorHub/nanohub/main.o/
+sensorHub/nanohub/bl.o/
+sensorHub/nanohub/comms.o/
+sensorHub/nanohub/nanohub-mtk.o/
+sensorHub/SCP_nanoHub/SCP_nanoHub.o/
+sensorHub/SCP_power_monitor/SCP_power_monitor.o/
+hwmon/hwmsen/hwmsen_helper.o/
+hwmon/sensor_dts/sensor_dts.o/
+hwmon/sensor_attributes/sensor_attr.o/
+hwmon/sensor_event/sensor_event.o/
+hwmon/sensor_performance/sensor_performance.o/
+hwmon/sensor_list/sensor_list.o/
+alsps/alsps.o/
+alsps/alsps_factory.o/
+alsps/aal_control.o/
+alsps/alspshub/alspshub.o/
+accelerometer/accel.o/
+accelerometer/accel_factory.o/
+accelerometer/accelhub/accelhub.o/
+gyroscope/gyroscope.o/
+gyroscope/gyro_factory.o/
+gyroscope/gyrohub/gyrohub.o/
+magnetometer/mag.o/
+magnetometer/mag_factory.o/
+magnetometer/maghub/maghub.o/
+barometer/barometer.o/
+barometer/barometer_factory.o/
+barometer/barohub/barohub.o/
+step_counter/step_counter.o/
+step_counter/stepsignhub/stepsignhub.o/
+situation/situation.o/
+situation/wake_gesture/wake_gesture.o/
+situation/pickup_gesture/pickup_gesture.o/
+situation/device_orientation/device_orientation.o/
+situation/motion_detect/motion_detect.o/
+situation/tilt_detector/tiltdetecthub.o/
+situation/sar/sarhub.o/
+situation/sar/sar_factory.o/
+sensorfusion/fusion.o/
+sensorfusion/uncali_acchub/uncali_acchub.o/
+sensorfusion/uncali_gyrohub/uncali_gyrohub.o/
+sensorfusion/uncali_maghub/uncali_maghub.o/
+/0              0           0     0     644     18872     `
+/26             0           0     0     644     6072      `
+/50             0           0     0     644     6816      `
+/77             0           0     0     644     9608      `
+/110            0           0     0     644     52344     `
+/147            0           0     0     644     4152      `
+/196            0           0     0     644     24160     `
+/226            0           0     0     644     9056      `
+/257            0           0     0     644     6728      `
+/296            0           0     0     644     5976      `
+/331            0           0     0     644     712       `
+/378            0           0     0     644     6952      `
+/411            0           0     0     644     32960     `
+/426            0           0     0     644     10608     `
+/449            0           0     0     644     5064      `
+/470            0           0     0     644     34888     `
+/497            0           0     0     644     20288     `
+/520            0           0     0     644     7744      `
+/551            0           0     0     644     23416     `
+/586            0           0     0     644     22688     `
+/609            0           0     0     644     8360      `
+/635            0           0     0     644     25520     `
+/664            0           0     0     644     21000     `
+/684            0           0     0     644     5984      `
+/712            0           0     0     644     23432     `
+/742            0           0     0     644     16904     `
+/765            0           0     0     644     5568      `
+/796            0           0     0     644     16688     `
+/825            0           0     0     644     26672     `
+/854            0           0     0     644     10352     `
+/894            0           0     0     644     24536     `
+/917            0           0     0     644     4872      `
+/956            0           0     0     644     5192      `
+/999            0           0     0     644     5328      `
+/1050           0           0     0     644     4944      `
+/1091           0           0     0     644     5240      `
+/1132           0           0     0     644     12560     `
+/1156           0           0     0     644     6296      `
+/1185           0           0     0     644     23704     `
+/1208           0           0     0     644     5216      `
+/1252           0           0     0     644     6128      `
+/1298           0           0     0     644     5216      `

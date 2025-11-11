@@ -1,0 +1,3 @@
+kernel/drivers/regulator/fixed.ko
+kernel/drivers/regulator/mt6358-regulator.ko
+kernel/drivers/regulator/rt5133-regulator.ko

@@ -1,0 +1,45 @@
+!<thin>
+//                                              298       `
+br.o/
+br_device.o/
+br_fdb.o/
+br_forward.o/
+br_if.o/
+br_input.o/
+br_ioctl.o/
+br_stp.o/
+br_stp_bpdu.o/
+br_stp_if.o/
+br_stp_timer.o/
+br_netlink.o/
+br_netlink_tunnel.o/
+br_arp_nd_proxy.o/
+br_sysfs_if.o/
+br_sysfs_br.o/
+br_nf_core.o/
+br_multicast.o/
+br_mdb.o/
+br_netfilter_hooks.o/
+br_netfilter_ipv6.o/
+
+/0             /0           0     0     644     7824      `
+/6              0           0     0     644     12816     `
+/19             0           0     0     644     28688     `
+/29             0           0     0     644     9144      `
+/43             0           0     0     644     16976     `
+/52             0           0     0     644     8440      `
+/64             0           0     0     644     7008      `
+/76             0           0     0     644     10208     `
+/86             0           0     0     644     5200      `
+/101            0           0     0     644     8360      `
+/114            0           0     0     644     4888      `
+/130            0           0     0     644     21304     `
+/144            0           0     0     644     3920      `
+/165            0           0     0     644     6624      `
+/184            0           0     0     644     17800     `
+/199            0           0     0     644     39496     `
+/214            0           0     0     644     2864      `
+/228            0           0     0     644     38336     `
+/244            0           0     0     644     11584     `
+/254            0           0     0     644     24664     `
+/276            0           0     0     644     5360      `

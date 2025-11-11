@@ -1,0 +1,58 @@
+!<thin>
+//                                              1002      `
+debug/common/mtk_dbg_fs_common.o/
+debug/common/mtk_lpm_timer.o/
+debug/common/mtk_lpm_pwr_gs.o/
+debug/common/gs/v1/mtk_lpm_pwr_gs_common.o/
+debug/common/gs/v1/mtk_lpm_pwr_gs_dump_clk.o/
+debug/common/gs/v1/mtk_lpm_pwr_gs_dump_pmic.o/
+debug/mt6781/mt6781_dbg.o/
+debug/mt6781/mt6781_dbg_lpm_fs.o/
+debug/mt6781/mt6781_dbg_lpm_rc_fs.o/
+debug/mt6781/mt6781_dbg_spm_fs.o/
+debug/mt6781/mt6781_logger.o/
+debug/mt6781/mt6781_lpm_trace_event.o/
+debug/mt6781/mtk_cpupm_dbg.o/
+debug/mt6781/mtk_cpuidle_status.o/
+debug/mt6781/mtk_cpuidle_cpc.o/
+debug/mt6781/mtk_idle_procfs.o/
+debug/mt6781/mtk_idle_procfs_state.o/
+debug/mt6781/mtk_idle_procfs_cpc.o/
+debug/mt6781/mtk_idle_procfs_profile.o/
+debug/mt6781/mtk_idle_procfs_control.o/
+debug/mt6781/mt6781_power_gs_compare.o/
+debug/mt6781/mtk_power_gs_6366_array.o/
+debug/mt6781/mtk_dcm_array.o/
+debug/mt6781/mtk_cg_array.o/
+platform/mt6781/mt6781.o/
+platform/mt6781/mtk_lp_plat_apmcu.o/
+platform/mt6781/mtk_lp_plat_apmcu_mbox.o/
+platform/mt6781/suspend/mt6781_suspend.o/
+/0              0           0     0     644     9856      `
+/34             0           0     0     644     2360      `
+/64             0           0     0     644     2912      `
+/95             0           0     0     644     1272      `
+/139            0           0     0     644     5912      `
+/185            0           0     0     644     4536      `
+/232            0           0     0     644     2928      `
+/259            0           0     0     644     5224      `
+/293            0           0     0     644     14632     `
+/330            0           0     0     644     18944     `
+/364            0           0     0     644     32448     `
+/394            0           0     0     644     5424      `
+/433            0           0     0     644     6064      `
+/463            0           0     0     644     17704     `
+/498            0           0     0     644     6576      `
+/530            0           0     0     644     9240      `
+/562            0           0     0     644     12592     `
+/600            0           0     0     644     7224      `
+/636            0           0     0     644     9256      `
+/676            0           0     0     644     17584     `
+/716            0           0     0     644     3520      `
+/756            0           0     0     644     6528      `
+/796            0           0     0     644     4448      `
+/826            0           0     0     644     4472      `
+/855            0           0     0     644     2824      `
+/881            0           0     0     644     9136      `
+/918            0           0     0     644     8896      `
+/960            0           0     0     644     13576     `

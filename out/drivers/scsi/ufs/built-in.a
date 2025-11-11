@@ -1,0 +1,18 @@
+!<thin>
+//                                              116       `
+ufshcd.o/
+ufs-sysfs.o/
+ufshcd-crypto.o/
+ufsfeature.o/
+ufstw.o/
+ufshcd-pltfrm.o/
+ufs-mediatek.o/
+ufs-mediatek-dbg.o/
+/0              0           0     0     644     247856    `
+/10             0           0     0     644     104008    `
+/23             0           0     0     644     14856     `
+/40             0           0     0     644     13888     `
+/54             0           0     0     644     53856     `
+/63             0           0     0     644     16408     `
+/80             0           0     0     644     49152     `
+/96             0           0     0     644     33944     `

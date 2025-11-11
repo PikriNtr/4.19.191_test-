@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/haptic_nv/built-in.a :=  rm -f drivers/misc/mediatek/haptic_nv/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/haptic_nv/built-in.a drivers/misc/mediatek/haptic_nv/aw_haptic.o drivers/misc/mediatek/haptic_nv/aw8622x.o drivers/misc/mediatek/haptic_nv/aw8624.o

@@ -1,0 +1,53 @@
+!<thin>
+//                                              366       `
+scsi.o/
+hosts.o/
+scsi_ioctl.o/
+scsicam.o/
+scsi_error.o/
+scsi_lib.o/
+scsi_lib_dma.o/
+scsi_scan.o/
+scsi_sysfs.o/
+scsi_devinfo.o/
+scsi_sysctl.o/
+scsi_proc.o/
+scsi_trace.o/
+scsi_logging.o/
+scsi_pm.o/
+scsi_common.o/
+ufs/ufshcd.o/
+ufs/ufs-sysfs.o/
+ufs/ufshcd-crypto.o/
+ufs/ufsfeature.o/
+ufs/ufstw.o/
+ufs/ufshcd-pltfrm.o/
+ufs/ufs-mediatek.o/
+ufs/ufs-mediatek-dbg.o/
+sd.o/
+
+/0              0           0     0     644     75832     `
+/8              0           0     0     644     22224     `
+/17             0           0     0     644     12552     `
+/31             0           0     0     644     5760      `
+/42             0           0     0     644     40504     `
+/56             0           0     0     644     81096     `
+/68             0           0     0     644     3688      `
+/84             0           0     0     644     34352     `
+/97             0           0     0     644     49376     `
+/111            0           0     0     644     35944     `
+/127            0           0     0     644     2672      `
+/142            0           0     0     644     12968     `
+/155            0           0     0     644     5808      `
+/169            0           0     0     644     20808     `
+/185            0           0     0     644     10744     `
+/196            0           0     0     644     10768     `
+/211            0           0     0     644     247856    `
+/225            0           0     0     644     104008    `
+/242            0           0     0     644     14856     `
+/263            0           0     0     644     13888     `
+/281            0           0     0     644     53856     `
+/294            0           0     0     644     16408     `
+/315            0           0     0     644     49152     `
+/335            0           0     0     644     33944     `
+/359            0           0     0     644     60464     `

@@ -1,0 +1,110 @@
+!<thin>
+//                                              692       `
+debug-monitors.o/
+entry.o/
+irq.o/
+fpsimd.o/
+entry-fpsimd.o/
+process.o/
+ptrace.o/
+setup.o/
+signal.o/
+sys.o/
+stacktrace.o/
+time.o/
+traps.o/
+io.o/
+vdso.o/
+hyp-stub.o/
+psci.o/
+cpu_ops.o/
+insn.o/
+return_address.o/
+cpuinfo.o/
+cpu_errata.o/
+cpufeature.o/
+alternative.o/
+cacheinfo.o/
+smp.o/
+smp_spin_table.o/
+topology.o/
+smccc-call.o/
+syscall.o/
+sys32.o/
+signal32.o/
+sys_compat.o/
+sigreturn32.o/
+kuser32.o/
+arm64ksyms.o/
+module.o/
+module-plts.o/
+perf_regs.o/
+perf_callchain.o/
+perf_event.o/
+hw_breakpoint.o/
+sleep.o/
+suspend.o/
+cpuidle.o/
+armv8_deprecated.o/
+kaslr.o/
+ssbd.o/
+vdso/vdso.o/
+probes/kprobes.o/
+probes/decode-insn.o/
+probes/kprobes_trampoline.o/
+probes/simulate-insn.o/
+probes/uprobes.o/
+/0              0           0     0     644     19400     `
+/18             0           0     0     644     71888     `
+/27             0           0     0     644     4632      `
+/34             0           0     0     644     32864     `
+/44             0           0     0     644     1256      `
+/60             0           0     0     644     17120     `
+/71             0           0     0     644     49736     `
+/81             0           0     0     644     17032     `
+/90             0           0     0     644     52952     `
+/100            0           0     0     644     28856     `
+/107            0           0     0     644     6216      `
+/121            0           0     0     644     3504      `
+/129            0           0     0     644     36776     `
+/138            0           0     0     644     6136      `
+/144            0           0     0     644     13896     `
+/152            0           0     0     644     5152      `
+/164            0           0     0     644     3904      `
+/172            0           0     0     644     2752      `
+/183            0           0     0     644     28520     `
+/191            0           0     0     644     3040      `
+/209            0           0     0     644     17800     `
+/220            0           0     0     644     26616     `
+/234            0           0     0     644     58168     `
+/248            0           0     0     644     6480      `
+/263            0           0     0     644     1568      `
+/276            0           0     0     644     37160     `
+/283            0           0     0     644     3120      `
+/301            0           0     0     644     12592     `
+/313            0           0     0     644     872       `
+/327            0           0     0     644     3032      `
+/338            0           0     0     644     33984     `
+/347            0           0     0     644     59136     `
+/359            0           0     0     644     2584      `
+/373            0           0     0     644     528       `
+/388            0           0     0     644     896       `
+/399            0           0     0     644     34592     `
+/413            0           0     0     644     5280      `
+/423            0           0     0     644     4752      `
+/438            0           0     0     644     1376      `
+/451            0           0     0     644     2984      `
+/469            0           0     0     644     38328     `
+/483            0           0     0     644     21112     `
+/500            0           0     0     644     1680      `
+/509            0           0     0     644     5760      `
+/520            0           0     0     644     2928      `
+/531            0           0     0     644     24016     `
+/551            0           0     0     644     4128      `
+/560            0           0     0     644     3120      `
+/568            0           0     0     644     8664      `
+/581            0           0     0     644     12304     `
+/599            0           0     0     644     3360      `
+/621            0           0     0     644     784       `
+/650            0           0     0     644     1904      `
+/674            0           0     0     644     4800      `

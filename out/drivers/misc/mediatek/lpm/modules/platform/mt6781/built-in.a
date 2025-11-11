@@ -1,0 +1,11 @@
+!<thin>
+//                                              84        `
+mt6781.o/
+mtk_lp_plat_apmcu.o/
+mtk_lp_plat_apmcu_mbox.o/
+suspend/mt6781_suspend.o/
+
+/0              0           0     0     644     2824      `
+/10             0           0     0     644     9136      `
+/31             0           0     0     644     8896      `
+/57             0           0     0     644     13576     `

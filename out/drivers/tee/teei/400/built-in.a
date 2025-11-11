@@ -1,0 +1,55 @@
+!<thin>
+//                                              604       `
+tee/tee_core.o/
+tee/tee_shm.o/
+tee/tee_shm_pool.o/
+tee/tee_client_api.o/
+tee/soter/core.o/
+tee/soter/call.o/
+tz_driver/teei_client_main.o/
+tz_driver/fdrv.o/
+tz_driver/backward_driver.o/
+tz_driver/irq_register.o/
+tz_driver/notify_queue.o/
+tz_driver/teei_fp.o/
+tz_driver/teei_smc_call.o/
+tz_driver/tz_log.o/
+tz_driver/switch_queue.o/
+tz_driver/teei_keymaster.o/
+tz_driver/teei_cancel_cmd.o/
+tz_driver/teei_client_transfer_data.o/
+tz_driver/sysfs.o/
+tz_driver/teei_task_link.o/
+tz_vfs/vfsFun.o/
+tz_vfs/fp_vendor.o/
+teei_fp/fp_func.o/
+ut_keymaster/ut_keymaster.o/
+tz_dcih/tz_dcih.o/
+tz_dcih/tz_dcih_test.o/
+
+/0              0           0     0     644     48520     `
+/16             0           0     0     644     19072     `
+/31             0           0     0     644     5768      `
+/51             0           0     0     644     26176     `
+/73             0           0     0     644     10944     `
+/91             0           0     0     644     8584      `
+/109            0           0     0     644     35616     `
+/139            0           0     0     644     8152      `
+/157            0           0     0     644     10912     `
+/186            0           0     0     644     7976      `
+/212            0           0     0     644     7528      `
+/238            0           0     0     644     3320      `
+/259            0           0     0     644     4520      `
+/286            0           0     0     644     9152      `
+/306            0           0     0     644     5616      `
+/332            0           0     0     644     2448      `
+/360            0           0     0     644     2696      `
+/389            0           0     0     644     5904      `
+/428            0           0     0     644     16144     `
+/447            0           0     0     644     4176      `
+/475            0           0     0     644     10200     `
+/492            0           0     0     644     2720      `
+/512            0           0     0     644     15432     `
+/531            0           0     0     644     7744      `
+/560            0           0     0     644     10552     `
+/579            0           0     0     644     11560     `

@@ -1,0 +1,30 @@
+!<thin>
+//                                              346       `
+common_v2/adsp_core.o/
+common_v2/adsp_fs.o/
+common_v2/adsp_semaphore.o/
+common_v2/adsp_logger.o/
+common_v2/adsp_feature_table.o/
+common_v2/adsp_timesync.o/
+mt6781/adsp_awake.o/
+mt6781/adsp_clk.o/
+mt6781/adsp_bus_monitor.o/
+mt6781/adsp_reserved_mem.o/
+mt6781/adsp_platform_driver.o/
+mt6781/adsp_platform.o/
+mt6781/adsp_ipi.o/
+mt6781/adsp_excep.o/
+/0              0           0     0     644     13256     `
+/23             0           0     0     644     12336     `
+/44             0           0     0     644     3496      `
+/72             0           0     0     644     7768      `
+/97             0           0     0     644     10536     `
+/129            0           0     0     644     3752      `
+/156            0           0     0     644     4112      `
+/177            0           0     0     644     7816      `
+/196            0           0     0     644     4528      `
+/223            0           0     0     644     9832      `
+/251            0           0     0     644     18640     `
+/282            0           0     0     644     9096      `
+/306            0           0     0     644     11504     `
+/325            0           0     0     644     18848     `

@@ -1,0 +1,1 @@
+cmd_sound/soc/codecs/aw87xxx/built-in.a :=  rm -f sound/soc/codecs/aw87xxx/built-in.a; aarch64-linux-gnu-ar rcSTPD sound/soc/codecs/aw87xxx/built-in.a sound/soc/codecs/aw87xxx/aw87xxx.o sound/soc/codecs/aw87xxx/aw87xxx_monitor.o sound/soc/codecs/aw87xxx/aw_bin_parse.o sound/soc/codecs/aw87xxx/awinic_dsp.o

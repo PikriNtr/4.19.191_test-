@@ -1,0 +1,9 @@
+!<thin>
+//                                              62        `
+phy-core.o/
+mediatek/phy-mtk-tphy.o/
+mediatek/phy-mtk-ufs.o/
+
+/0              0           0     0     644     48256     `
+/12             0           0     0     644     50496     `
+/37             0           0     0     644     10744     `

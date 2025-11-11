@@ -1,0 +1,26 @@
+!<thin>
+//                                              286       `
+dip/cameradip_dummy.o/
+dip/isp_6s/camera_dip.o/
+src/cameraisp_dummy.o/
+src/mt6853/camera_isp.o/
+src/mt6853/cam_qos.o/
+rsc/engine_request.o/
+rsc/isp_6s/camera_rsc.o/
+mfb/camera_mfb_dummy.o/
+mfb/isp_6s/engine_request.o/
+mfb/isp_6s/camera_mfb.o/
+fdvt/fdvt_dummy.o/
+fdvt/5.1/camera_fdvt.o/
+/0              0           0     0     644     712       `
+/23             0           0     0     644     595248    `
+/48             0           0     0     644     712       `
+/71             0           0     0     644     371160    `
+/96             0           0     0     644     18864     `
+/118            0           0     0     644     23024     `
+/140            0           0     0     644     75032     `
+/165            0           0     0     644     712       `
+/189            0           0     0     644     16576     `
+/218            0           0     0     644     133896    `
+/243            0           0     0     644     704       `
+/262            0           0     0     644     98784     `

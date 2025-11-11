@@ -1,0 +1,25 @@
+!<thin>
+//                                              292       `
+of_touchscreen.o/
+wt_tp_grip_area.o/
+wt_tp_palm.o/
+xiaomi/xiaomi_touch.o/
+goodix_gtx8/goodix_ts_i2c.o/
+goodix_gtx8/goodix_ts_core.o/
+goodix_gtx8/goodix_cfg_bin.o/
+goodix_gtx8/goodix_gtx8_update.o/
+goodix_gtx8/goodix_ts_test.o/
+goodix_gtx8/goodix_ts_tools.o/
+goodix_gtx8/goodix_ts_gesture.o/
+
+/0              0           0     0     644     6776      `
+/18             0           0     0     644     11560     `
+/37             0           0     0     644     11480     `
+/51             0           0     0     644     16312     `
+/74             0           0     0     644     56536     `
+/103            0           0     0     644     88488     `
+/133            0           0     0     644     19592     `
+/163            0           0     0     644     39496     `
+/197            0           0     0     644     109872    `
+/227            0           0     0     644     20880     `
+/258            0           0     0     644     15336     `

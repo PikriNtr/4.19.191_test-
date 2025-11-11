@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/cameraisp/src/mt6853/built-in.a :=  rm -f drivers/misc/mediatek/cameraisp/src/mt6853/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/cameraisp/src/mt6853/built-in.a drivers/misc/mediatek/cameraisp/src/mt6853/camera_isp.o drivers/misc/mediatek/cameraisp/src/mt6853/cam_qos.o

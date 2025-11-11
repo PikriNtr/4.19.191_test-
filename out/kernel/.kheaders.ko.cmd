@@ -1,0 +1,1 @@
+cmd_kernel/kheaders.ko := aarch64-linux-gnu-ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments -T ../scripts/module-common.lds -T ../arch/arm64/kernel/module.lds  --build-id  -o kernel/kheaders.ko kernel/kheaders.o kernel/kheaders.mod.o ;  true

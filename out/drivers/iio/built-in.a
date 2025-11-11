@@ -1,0 +1,17 @@
+!<thin>
+//                                              142       `
+industrialio-core.o/
+industrialio-event.o/
+inkern.o/
+industrialio-buffer.o/
+adc/mt635x-auxadc_v1.o/
+adc/mt6577_auxadc.o/
+buffer/kfifo_buf.o/
+
+/0              0           0     0     644     53600     `
+/21             0           0     0     644     11632     `
+/43             0           0     0     644     36256     `
+/53             0           0     0     644     25568     `
+/76             0           0     0     644     15528     `
+/100            0           0     0     644     17800     `
+/121            0           0     0     644     9440      `

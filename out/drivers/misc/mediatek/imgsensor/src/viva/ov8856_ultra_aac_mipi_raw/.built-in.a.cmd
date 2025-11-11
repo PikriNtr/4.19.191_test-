@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/imgsensor/src/viva/ov8856_ultra_aac_mipi_raw/built-in.a :=  rm -f drivers/misc/mediatek/imgsensor/src/viva/ov8856_ultra_aac_mipi_raw/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/imgsensor/src/viva/ov8856_ultra_aac_mipi_raw/built-in.a drivers/misc/mediatek/imgsensor/src/viva/ov8856_ultra_aac_mipi_raw/ov8856_ultra_aac_mipi_raw.o

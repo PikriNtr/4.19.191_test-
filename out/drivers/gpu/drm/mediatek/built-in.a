@@ -1,0 +1,93 @@
+!<thin>
+//                                              772       `
+mtk_drm_drv.o/
+mtk_disp_color.o/
+mtk_disp_ccorr.o/
+mtk_disp_gamma.o/
+mtk_disp_aal.o/
+mtk_disp_dither.o/
+mtk_disp_ovl.o/
+mtk_disp_rdma.o/
+mtk_disp_rsz.o/
+mtk_disp_wdma.o/
+mtk_drm_crtc.o/
+mtk_drm_ddp.o/
+mtk_drm_ddp_addon.o/
+mtk_drm_ddp_comp.o/
+mtk_drm_fb.o/
+mtk_drm_gem.o/
+mtk_drm_plane.o/
+mtk_dsi.o/
+mtk_mipi_tx.o/
+mtk_writeback.o/
+mtk_sync.o/
+mtk_fence.o/
+mtk_drm_session.o/
+mtk_dump.o/
+mtk_debug.o/
+mtk_layering_rule.o/
+mtk_layering_rule_base.o/
+mtk_rect.o/
+mtk_drm_mmp.o/
+mtk_drm_trace.o/
+mtk_panel_ext.o/
+mtk_drm_helper.o/
+mtk_drm_lowpower.o/
+mtk_disp_postmask.o/
+mtk_drm_assert.o/
+mtk_drm_fbconsole.o/
+mtk_disp_recovery.o/
+mtk_disp_pmqos.o/
+mtk_disp_dsc.o/
+mtk_drm_arr.o/
+mtk_disp_merge.o/
+mtk_dmdp_aal.o/
+mtk_fbconfig_kdebug.o/
+mi_disp_esd_check.o/
+mtk_drm_fbdev.o/
+
+/0              0           0     0     644     127376    `
+/15             0           0     0     644     83424     `
+/33             0           0     0     644     56568     `
+/51             0           0     0     644     20456     `
+/69             0           0     0     644     82040     `
+/85             0           0     0     644     22000     `
+/104            0           0     0     644     101440    `
+/120            0           0     0     644     75536     `
+/137            0           0     0     644     22520     `
+/153            0           0     0     644     60368     `
+/170            0           0     0     644     297432    `
+/186            0           0     0     644     192352    `
+/201            0           0     0     644     13560     `
+/222            0           0     0     644     24104     `
+/242            0           0     0     644     5928      `
+/256            0           0     0     644     28112     `
+/271            0           0     0     644     19768     `
+/288            0           0     0     644     233944    `
+/299            0           0     0     644     87584     `
+/314            0           0     0     644     4096      `
+/331            0           0     0     644     8656      `
+/343            0           0     0     644     32344     `
+/356            0           0     0     644     8768      `
+/375            0           0     0     644     11552     `
+/387            0           0     0     644     110496    `
+/400            0           0     0     644     13720     `
+/421            0           0     0     644     55496     `
+/447            0           0     0     644     2096      `
+/459            0           0     0     644     18672     `
+/474            0           0     0     644     5200      `
+/491            0           0     0     644     4168      `
+/508            0           0     0     644     9040      `
+/526            0           0     0     644     24616     `
+/546            0           0     0     644     22304     `
+/567            0           0     0     644     23264     `
+/585            0           0     0     644     10528     `
+/606            0           0     0     644     27712     `
+/627            0           0     0     644     14560     `
+/645            0           0     0     644     31056     `
+/661            0           0     0     644     8432      `
+/676            0           0     0     644     13040     `
+/694            0           0     0     644     16792     `
+/710            0           0     0     644     1464      `
+/733            0           0     0     644     19376     `
+/754            0           0     0     644     24904     `

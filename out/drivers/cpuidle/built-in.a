@@ -1,0 +1,18 @@
+!<thin>
+//                                              120       `
+cpuidle.o/
+driver.o/
+governor.o/
+sysfs.o/
+governors/menu.o/
+governors/mtk_menu.o/
+dt_idle_states.o/
+cpuidle-mediatek.o/
+/0              0           0     0     644     23688     `
+/11             0           0     0     644     9928      `
+/21             0           0     0     644     4864      `
+/33             0           0     0     644     17016     `
+/42             0           0     0     644     5824      `
+/60             0           0     0     644     8104      `
+/82             0           0     0     644     5448      `
+/100            0           0     0     644     7416      `

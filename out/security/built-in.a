@@ -1,0 +1,77 @@
+!<thin>
+//                                              678       `
+keys/gc.o/
+keys/key.o/
+keys/keyring.o/
+keys/keyctl.o/
+keys/permission.o/
+keys/process_keys.o/
+keys/request_key.o/
+keys/request_key_auth.o/
+keys/user_defined.o/
+keys/compat.o/
+keys/proc.o/
+keys/sysctl.o/
+commoncap.o/
+min_addr.o/
+security.o/
+selinux/avc.o/
+selinux/hooks.o/
+selinux/selinuxfs.o/
+selinux/netlink.o/
+selinux/nlmsgtab.o/
+selinux/netif.o/
+selinux/netnode.o/
+selinux/netport.o/
+selinux/ss/ebitmap.o/
+selinux/ss/hashtab.o/
+selinux/ss/symtab.o/
+selinux/ss/sidtab.o/
+selinux/ss/avtab.o/
+selinux/ss/policydb.o/
+selinux/ss/services.o/
+selinux/ss/conditional.o/
+selinux/ss/mls.o/
+selinux/ss/status.o/
+lsm_audit.o/
+bpf/hooks.o/
+integrity/iint.o/
+integrity/integrity_audit.o/
+
+/0              0           0     0     644     10816     `
+/11             0           0     0     644     30640     `
+/23             0           0     0     644     23712     `
+/39             0           0     0     644     22528     `
+/54             0           0     0     644     3432      `
+/73             0           0     0     644     13968     `
+/94             0           0     0     644     15856     `
+/114            0           0     0     644     6400      `
+/139            0           0     0     644     10896     `
+/160            0           0     0     644     3512      `
+/175            0           0     0     644     7472      `
+/188            0           0     0     644     2576      `
+/203            0           0     0     644     14168     `
+/216            0           0     0     644     3568      `
+/228            0           0     0     644     103952    `
+/240            0           0     0     644     92288     `
+/255            0           0     0     644     145456    `
+/272            0           0     0     644     51576     `
+/293            0           0     0     644     3752      `
+/312            0           0     0     644     3592      `
+/332            0           0     0     644     6560      `
+/349            0           0     0     644     5368      `
+/368            0           0     0     644     4472      `
+/387            0           0     0     644     6720      `
+/409            0           0     0     644     3360      `
+/431            0           0     0     644     1392      `
+/452            0           0     0     644     8016      `
+/473            0           0     0     644     10320     `
+/493            0           0     0     644     52320     `
+/516            0           0     0     644     54840     `
+/539            0           0     0     644     9048      `
+/565            0           0     0     644     8224      `
+/583            0           0     0     644     2288      `
+/604            0           0     0     644     8944      `
+/617            0           0     0     644     29720     `
+/630            0           0     0     644     7408      `
+/648            0           0     0     644     3784      `

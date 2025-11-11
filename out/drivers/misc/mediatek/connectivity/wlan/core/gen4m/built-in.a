@@ -1,0 +1,202 @@
+!<thin>
+//                                              2006      `
+os/linux/plat/mt6781/plat_priv.o/
+wlan_service/agent/agent.o/
+wlan_service/service/service_test.o/
+wlan_service/service/test_engine.o/
+wlan_service/glue/osal/gen4m/sys_adaption_gen4m.o/
+wlan_service/glue/osal/gen4m/net_adaption_gen4m.o/
+wlan_service/glue/hal/gen4m/operation_gen4m.o/
+common/dump.o/
+common/wlan_lib.o/
+common/wlan_oid.o/
+common/wlan_bow.o/
+common/debug.o/
+common/wlan_p2p.o/
+common/wlan_he.o/
+nic/nic.o/
+nic/nic_tx.o/
+nic/nic_txd_v1.o/
+nic/nic_rxd_v1.o/
+nic/nic_rx.o/
+nic/nic_pwr_mgt.o/
+nic/nic_rate.o/
+nic/cmd_buf.o/
+nic/que_mgt.o/
+nic/nic_cmd_event.o/
+nic/nic_umac.o/
+nic/p2p_nic.o/
+os/linux/gl_init.o/
+os/linux/gl_kal.o/
+os/linux/gl_bow.o/
+os/linux/gl_wext.o/
+os/linux/gl_wext_priv.o/
+os/linux/gl_ate_agent.o/
+os/linux/gl_qa_agent.o/
+os/linux/gl_hook_api.o/
+os/linux/gl_rst.o/
+os/linux/gl_cfg80211.o/
+os/linux/gl_proc.o/
+os/linux/gl_sys.o/
+os/linux/gl_vendor.o/
+os/linux/platform.o/
+os/linux/gl_p2p.o/
+os/linux/gl_p2p_cfg80211.o/
+os/linux/gl_p2p_init.o/
+os/linux/gl_p2p_kal.o/
+os/linux/hif/common/hal_pdma.o/
+os/linux/hif/common/kal_pdma.o/
+os/linux/hif/common/dbg_pdma.o/
+os/linux/hif/common/sw_wfdma.o/
+os/linux/hif/axi/axi.o/
+mgmt/ais_fsm.o/
+mgmt/aaa_fsm.o/
+mgmt/assoc.o/
+mgmt/auth.o/
+mgmt/bss.o/
+mgmt/cnm.o/
+mgmt/cnm_timer.o/
+mgmt/cnm_mem.o/
+mgmt/hem_mbox.o/
+mgmt/mib.o/
+mgmt/privacy.o/
+mgmt/rate.o/
+mgmt/rlm.o/
+mgmt/rlm_domain.o/
+mgmt/reg_rule.o/
+mgmt/rlm_obss.o/
+mgmt/rlm_protection.o/
+mgmt/rrm.o/
+mgmt/rsn.o/
+mgmt/saa_fsm.o/
+mgmt/scan.o/
+mgmt/scan_fsm.o/
+mgmt/scan_cache.o/
+mgmt/swcr.o/
+mgmt/roaming_fsm.o/
+mgmt/tkip_mic.o/
+mgmt/hs20.o/
+mgmt/tdls.o/
+mgmt/wnm.o/
+mgmt/qosmap.o/
+mgmt/ap_selection.o/
+mgmt/wmm.o/
+mgmt/mddp.o/
+mgmt/stats.o/
+mgmt/p2p_dev_fsm.o/
+mgmt/p2p_dev_state.o/
+mgmt/p2p_role_fsm.o/
+mgmt/p2p_role_state.o/
+mgmt/p2p_func.o/
+mgmt/p2p_scan.o/
+mgmt/p2p_ie.o/
+mgmt/p2p_rlm.o/
+mgmt/p2p_assoc.o/
+mgmt/p2p_bss.o/
+mgmt/p2p_rlm_obss.o/
+mgmt/p2p_fsm.o/
+mgmt/wapi.o/
+chips/common/cmm_asic_connac.o/
+chips/common/dbg_connac.o/
+chips/common/fw_dl.o/
+chips/soc2_1x1/soc2_1x1.o/
+/0              0           0     0     644     5520      `
+/34             0           0     0     644     118920    `
+/62             0           0     0     644     39096     `
+/99             0           0     0     644     33144     `
+/135            0           0     0     644     3208      `
+/186            0           0     0     644     3688      `
+/237            0           0     0     644     28336     `
+/284            0           0     0     644     8280      `
+/299            0           0     0     644     187000    `
+/318            0           0     0     644     294384    `
+/337            0           0     0     644     704       `
+/356            0           0     0     644     14032     `
+/372            0           0     0     644     27576     `
+/391            0           0     0     644     704       `
+/409            0           0     0     644     70040     `
+/420            0           0     0     644     94520     `
+/434            0           0     0     644     6800      `
+/452            0           0     0     644     3912      `
+/470            0           0     0     644     56576     `
+/484            0           0     0     644     2376      `
+/503            0           0     0     644     17944     `
+/519            0           0     0     644     6160      `
+/534            0           0     0     644     80848     `
+/549            0           0     0     644     96648     `
+/570            0           0     0     644     19136     `
+/586            0           0     0     644     3680      `
+/601            0           0     0     644     81112     `
+/621            0           0     0     644     155264    `
+/640            0           0     0     644     704       `
+/659            0           0     0     644     64944     `
+/679            0           0     0     644     231096    `
+/704            0           0     0     644     46448     `
+/729            0           0     0     644     129952    `
+/753            0           0     0     644     56696     `
+/777            0           0     0     644     6712      `
+/796            0           0     0     644     81056     `
+/820            0           0     0     644     33000     `
+/840            0           0     0     644     704       `
+/859            0           0     0     644     39136     `
+/881            0           0     0     644     3208      `
+/902            0           0     0     644     28944     `
+/921            0           0     0     644     44776     `
+/949            0           0     0     644     3704      `
+/973            0           0     0     644     41336     `
+/996            0           0     0     644     61816     `
+/1028           0           0     0     644     20424     `
+/1060           0           0     0     644     39832     `
+/1092           0           0     0     644     4360      `
+/1124           0           0     0     644     20064     `
+/1148           0           0     0     644     75760     `
+/1164           0           0     0     644     10472     `
+/1180           0           0     0     644     19040     `
+/1194           0           0     0     644     9768      `
+/1207           0           0     0     644     19416     `
+/1219           0           0     0     644     51448     `
+/1231           0           0     0     644     12088     `
+/1249           0           0     0     644     26000     `
+/1265           0           0     0     644     17976     `
+/1282           0           0     0     644     1032      `
+/1294           0           0     0     644     10432     `
+/1310           0           0     0     644     4424      `
+/1323           0           0     0     644     68904     `
+/1335           0           0     0     644     80048     `
+/1354           0           0     0     644     5192      `
+/1371           0           0     0     644     6592      `
+/1388           0           0     0     644     712       `
+/1411           0           0     0     644     22240     `
+/1423           0           0     0     644     25992     `
+/1435           0           0     0     644     13296     `
+/1451           0           0     0     644     46184     `
+/1464           0           0     0     644     22832     `
+/1481           0           0     0     644     2032      `
+/1500           0           0     0     644     12456     `
+/1513           0           0     0     644     7704      `
+/1533           0           0     0     644     5520      `
+/1550           0           0     0     644     704       `
+/1563           0           0     0     644     11640     `
+/1576           0           0     0     644     3984      `
+/1588           0           0     0     644     4328      `
+/1603           0           0     0     644     11008     `
+/1624           0           0     0     644     24016     `
+/1636           0           0     0     644     704       `
+/1649           0           0     0     644     7936      `
+/1663           0           0     0     644     18192     `
+/1683           0           0     0     644     7040      `
+/1705           0           0     0     644     43472     `
+/1726           0           0     0     644     8088      `
+/1749           0           0     0     644     67992     `
+/1766           0           0     0     644     3504      `
+/1783           0           0     0     644     1672      `
+/1798           0           0     0     644     14984     `
+/1814           0           0     0     644     1048      `
+/1832           0           0     0     644     704       `
+/1848           0           0     0     644     7544      `
+/1869           0           0     0     644     7488      `
+/1885           0           0     0     644     1440      `
+/1898           0           0     0     644     43600     `
+/1930           0           0     0     644     80648     `
+/1957           0           0     0     644     28760     `
+/1979           0           0     0     644     19624     `

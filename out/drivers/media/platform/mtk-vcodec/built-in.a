@@ -1,0 +1,39 @@
+!<thin>
+//                                              370       `
+mtk_vcodec_dec_drv.o/
+vdec_drv_if.o/
+mtk_vcodec_dec.o/
+mt6781/mtk_vcodec_dec_pm.o/
+vdec/vdec_common_if.o/
+vdec/vdec_log_if.o/
+vdec_vcu_if.o/
+mtk_vcodec_enc.o/
+mtk_vcodec_enc_drv.o/
+mt6781/mtk_vcodec_enc_pm.o/
+venc_drv_if.o/
+venc/venc_common_if.o/
+venc/venc_log_if.o/
+venc_vcu_if.o/
+mt6781/mtk_vcodec_intr.o/
+mtk_vcodec_util.o/
+mt6781/vcodec_dvfs.o/
+mt6781/vcodec_bw.o/
+
+/0              0           0     0     644     24656     `
+/22             0           0     0     644     8656      `
+/37             0           0     0     644     77696     `
+/55             0           0     0     644     29936     `
+/83             0           0     0     644     15248     `
+/106            0           0     0     644     2008      `
+/126            0           0     0     644     24520     `
+/141            0           0     0     644     83072     `
+/159            0           0     0     644     22752     `
+/181            0           0     0     644     14560     `
+/209            0           0     0     644     9688      `
+/224            0           0     0     644     13376     `
+/247            0           0     0     644     2016      `
+/267            0           0     0     644     16128     `
+/282            0           0     0     644     17024     `
+/308            0           0     0     644     26104     `
+/327            0           0     0     644     7552      `
+/349            0           0     0     644     1480      `

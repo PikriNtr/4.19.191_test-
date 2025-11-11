@@ -1,0 +1,1 @@
+cmd_sound/soc/mediatek/built-in.a :=  rm -f sound/soc/mediatek/built-in.a; aarch64-linux-gnu-ar rcSTPD sound/soc/mediatek/built-in.a sound/soc/mediatek/scp_ultra/built-in.a sound/soc/mediatek/audio_dsp/v2/built-in.a sound/soc/mediatek/common_int/built-in.a sound/soc/mediatek/common/built-in.a sound/soc/mediatek/mt6781/built-in.a

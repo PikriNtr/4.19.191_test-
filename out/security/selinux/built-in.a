@@ -1,0 +1,38 @@
+!<thin>
+//                                              220       `
+avc.o/
+hooks.o/
+selinuxfs.o/
+netlink.o/
+nlmsgtab.o/
+netif.o/
+netnode.o/
+netport.o/
+ss/ebitmap.o/
+ss/hashtab.o/
+ss/symtab.o/
+ss/sidtab.o/
+ss/avtab.o/
+ss/policydb.o/
+ss/services.o/
+ss/conditional.o/
+ss/mls.o/
+ss/status.o/
+/0              0           0     0     644     92288     `
+/7              0           0     0     644     145456    `
+/16             0           0     0     644     51576     `
+/29             0           0     0     644     3752      `
+/40             0           0     0     644     3592      `
+/52             0           0     0     644     6560      `
+/61             0           0     0     644     5368      `
+/72             0           0     0     644     4472      `
+/83             0           0     0     644     6720      `
+/97             0           0     0     644     3360      `
+/111            0           0     0     644     1392      `
+/124            0           0     0     644     8016      `
+/137            0           0     0     644     10320     `
+/149            0           0     0     644     52320     `
+/164            0           0     0     644     54840     `
+/179            0           0     0     644     9048      `
+/197            0           0     0     644     8224      `
+/207            0           0     0     644     2288      `

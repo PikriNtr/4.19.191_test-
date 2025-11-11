@@ -1,0 +1,14 @@
+!<thin>
+//                                              96        `
+adsp_core.o/
+adsp_fs.o/
+adsp_semaphore.o/
+adsp_logger.o/
+adsp_feature_table.o/
+adsp_timesync.o/
+/0              0           0     0     644     13256     `
+/13             0           0     0     644     12336     `
+/24             0           0     0     644     3496      `
+/42             0           0     0     644     7768      `
+/57             0           0     0     644     10536     `
+/79             0           0     0     644     3752      `

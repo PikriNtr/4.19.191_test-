@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/lpm/modules/debug/built-in.a :=  rm -f drivers/misc/mediatek/lpm/modules/debug/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/lpm/modules/debug/built-in.a drivers/misc/mediatek/lpm/modules/debug/common/built-in.a drivers/misc/mediatek/lpm/modules/debug/mt6781/built-in.a

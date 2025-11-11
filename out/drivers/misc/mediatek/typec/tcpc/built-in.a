@@ -1,0 +1,79 @@
+!<thin>
+//                                              740       `
+tcpc_rt1711h.o/
+tcpci_core.o/
+tcpci_typec.o/
+tcpci_timer.o/
+tcpm.o/
+tcpci.o/
+pd_dbg_info.o/
+tcpci_alert.o/
+rt_pd_manager.o/
+tcpci_event.o/
+pd_core.o/
+pd_policy_engine.o/
+pd_process_evt.o/
+pd_dpm_core.o/
+pd_dpm_uvdm.o/
+pd_dpm_alt_mode_dp.o/
+pd_dpm_pdo_select.o/
+pd_dpm_reaction.o/
+pd_process_evt_snk.o/
+pd_process_evt_src.o/
+pd_process_evt_vdm.o/
+pd_process_evt_drs.o/
+pd_process_evt_prs.o/
+pd_process_evt_vcs.o/
+pd_process_evt_dbg.o/
+pd_process_evt_tcp.o/
+pd_process_evt_com.o/
+pd_policy_engine_src.o/
+pd_policy_engine_snk.o/
+pd_policy_engine_ufp.o/
+pd_policy_engine_vcs.o/
+pd_policy_engine_dfp.o/
+pd_policy_engine_dr.o/
+pd_policy_engine_drs.o/
+pd_policy_engine_prs.o/
+pd_policy_engine_dbg.o/
+pd_policy_engine_com.o/
+pd_dpm_alt_mode_dc.o/
+
+/0              0           0     0     644     54920     `
+/16             0           0     0     644     31424     `
+/30             0           0     0     644     30736     `
+/45             0           0     0     644     26592     `
+/60             0           0     0     644     35832     `
+/68             0           0     0     644     18784     `
+/77             0           0     0     644     712       `
+/92             0           0     0     644     13280     `
+/107            0           0     0     644     17112     `
+/124            0           0     0     644     27520     `
+/139            0           0     0     644     29736     `
+/150            0           0     0     644     25632     `
+/170            0           0     0     644     12280     `
+/188            0           0     0     644     34960     `
+/203            0           0     0     644     712       `
+/218            0           0     0     644     18336     `
+/240            0           0     0     644     3432      `
+/261            0           0     0     644     6064      `
+/280            0           0     0     644     4472      `
+/302            0           0     0     644     4712      `
+/324            0           0     0     644     6512      `
+/346            0           0     0     644     2080      `
+/368            0           0     0     644     3704      `
+/390            0           0     0     644     1608      `
+/412            0           0     0     644     712       `
+/434            0           0     0     644     2816      `
+/456            0           0     0     644     4536      `
+/478            0           0     0     644     6144      `
+/502            0           0     0     644     6656      `
+/526            0           0     0     644     2456      `
+/550            0           0     0     644     1888      `
+/574            0           0     0     644     4752      `
+/598            0           0     0     644     2120      `
+/621            0           0     0     644     2104      `
+/645            0           0     0     644     3152      `
+/669            0           0     0     644     720       `
+/693            0           0     0     644     5848      `
+/717            0           0     0     644     9288      `

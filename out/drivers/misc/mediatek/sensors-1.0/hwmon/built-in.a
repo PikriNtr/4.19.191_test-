@@ -1,0 +1,15 @@
+!<thin>
+//                                              180       `
+hwmsen/hwmsen_helper.o/
+sensor_dts/sensor_dts.o/
+sensor_attributes/sensor_attr.o/
+sensor_event/sensor_event.o/
+sensor_performance/sensor_performance.o/
+sensor_list/sensor_list.o/
+
+/0              0           0     0     644     24160     `
+/24             0           0     0     644     9056      `
+/49             0           0     0     644     6728      `
+/82             0           0     0     644     5976      `
+/111            0           0     0     644     712       `
+/152            0           0     0     644     6952      `

@@ -1,0 +1,21 @@
+!<thin>
+//                                              154       `
+i2c-boardinfo.o/
+i2c-core-base.o/
+i2c-core-smbus.o/
+i2c-core-of.o/
+i2c-dev.o/
+i2c-mux.o/
+algos/i2c-algo-bit.o/
+busses/i2c-mtk.o/
+busses/i2c-mtk_debug.o/
+
+/0              0           0     0     644     5448      `
+/17             0           0     0     644     93640     `
+/34             0           0     0     644     47752     `
+/52             0           0     0     644     10248     `
+/67             0           0     0     644     18656     `
+/78             0           0     0     644     12416     `
+/89             0           0     0     644     12592     `
+/111            0           0     0     644     93392     `
+/129            0           0     0     644     14296     `

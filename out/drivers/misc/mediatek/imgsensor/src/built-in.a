@@ -1,0 +1,68 @@
+!<thin>
+//                                              1530      `
+common/v1_1/imgsensor.o/
+common/v1_1/imgsensor_hw.o/
+common/v1_1/imgsensor_i2c.o/
+common/v1_1/imgsensor_legacy.o/
+common/v1_1/imgsensor_proc.o/
+common/v1_1/imgsensor_sensor_list.o/
+common/v1_1/seninf.o/
+common/v1_1/n3d_fsync/n3d.o/
+common/v1_1/n3d_fsync/n3d_clk.o/
+common/v1_1/n3d_fsync/n3d_hw.o/
+common/v1_1/n3d_fsync/vsync_recorder.o/
+common/v1_1/n3d_fsync/frame-sync/frame_sync.o/
+common/v1_1/n3d_fsync/frame-sync/frame_sync_algo.o/
+common/v1_1/n3d_fsync/frame-sync/frame_monitor.o/
+viva/s5khm2sd_main_sunny_mipi_raw/s5khm2sd_main_sunny_mipi_raw.o/
+viva/s5khm2sd_main_ofilm_mipi_raw/s5khm2sd_main_ofilm_mipi_raw.o/
+viva/hi1634q_front_ofilm_mipi_raw/hi1634q_front_ofilm_mipi_raw.o/
+viva/hi1634q_front_qtech_mipi_raw/hi1634q_front_qtech_mipi_raw.o/
+viva/ov8856_ultra_aac_mipi_raw/ov8856_ultra_aac_mipi_raw.o/
+viva/imx355_ultra_sunny_mipi_raw/imx355_ultra_sunny_mipi_raw.o/
+viva/ov02b1b_depth_sunny_mipi_raw/ov02b1b_depth_sunny_mipi_raw.o/
+viva/ov02b1b_depth_truly_mipi_raw/ov02b1b_depth_truly_mipi_raw.o/
+viva/gc02m1_macro_ofilm_mipi_raw/gc02m1_macro_ofilm_mipi_raw.o/
+viva/gc02m1_macro_ofilm_mipi_raw/gc02m1_macro_ofilm_mipi_raw_eeprom.o/
+viva/gc02m1_macro_aac_mipi_raw/gc02m1_macro_aac_mipi_raw.o/
+viva/gc02m1_macro_aac_mipi_raw/gc02m1_macro_aac_mipi_raw_eeprom.o/
+common/v1_1/camera_hw/regulator/regulator.o/
+common/v1_1/camera_hw/gpio/gpio.o/
+common/v1_1/camera_hw/mclk/mclk.o/
+viva/camera_hw_mt6781/imgsensor_cfg_table.o/
+viva/camera_hw_mt6781/imgsensor_pwr_seq.o/
+common/v1_1/seninf_clk.o/
+viva/seninf_mt6781/seninf_irq.o/
+/0              0           0     0     644     72872     `
+/25             0           0     0     644     8304      `
+/53             0           0     0     644     16928     `
+/82             0           0     0     644     2256      `
+/114            0           0     0     644     19528     `
+/144            0           0     0     644     3352      `
+/181            0           0     0     644     18968     `
+/203            0           0     0     644     17960     `
+/232            0           0     0     644     6312      `
+/265            0           0     0     644     3960      `
+/297            0           0     0     644     5176      `
+/337            0           0     0     644     17064     `
+/384            0           0     0     644     11744     `
+/436            0           0     0     644     4952      `
+/486            0           0     0     644     115632    `
+/552            0           0     0     644     115648    `
+/618            0           0     0     644     21328     `
+/684            0           0     0     644     21336     `
+/750            0           0     0     644     67024     `
+/810            0           0     0     644     41824     `
+/874            0           0     0     644     53360     `
+/940            0           0     0     644     53352     `
+/1006           0           0     0     644     29472     `
+/1070           0           0     0     644     4544      `
+/1141           0           0     0     644     29392     `
+/1201           0           0     0     644     4520      `
+/1268           0           0     0     644     6680      `
+/1313           0           0     0     644     4200      `
+/1348           0           0     0     644     5000      `
+/1383           0           0     0     644     2704      `
+/1428           0           0     0     644     4408      `
+/1471           0           0     0     644     9136      `
+/1497           0           0     0     644     784       `

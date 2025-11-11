@@ -1,0 +1,1 @@
+cmd_drivers/scsi/ufs/built-in.a :=  rm -f drivers/scsi/ufs/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/scsi/ufs/built-in.a drivers/scsi/ufs/ufshcd.o drivers/scsi/ufs/ufs-sysfs.o drivers/scsi/ufs/ufshcd-crypto.o drivers/scsi/ufs/ufsfeature.o drivers/scsi/ufs/ufstw.o drivers/scsi/ufs/ufshcd-pltfrm.o drivers/scsi/ufs/ufs-mediatek.o drivers/scsi/ufs/ufs-mediatek-dbg.o

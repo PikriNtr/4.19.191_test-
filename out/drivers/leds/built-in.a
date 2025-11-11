@@ -1,0 +1,12 @@
+!<thin>
+//                                              82        `
+led-core.o/
+led-class.o/
+led-triggers.o/
+leds-mtk-pwm.o/
+trigger/ledtrig-timer.o/
+/0              0           0     0     644     18968     `
+/12             0           0     0     644     16840     `
+/25             0           0     0     644     22640     `
+/41             0           0     0     644     19504     `
+/57             0           0     0     644     5208      `

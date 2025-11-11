@@ -1,0 +1,19 @@
+!<thin>
+//                                              212       `
+situation.o/
+wake_gesture/wake_gesture.o/
+pickup_gesture/pickup_gesture.o/
+device_orientation/device_orientation.o/
+motion_detect/motion_detect.o/
+tilt_detector/tiltdetecthub.o/
+sar/sarhub.o/
+sar/sar_factory.o/
+
+/0              0           0     0     644     24536     `
+/13             0           0     0     644     4872      `
+/42             0           0     0     644     5192      `
+/75             0           0     0     644     5328      `
+/116            0           0     0     644     4944      `
+/147            0           0     0     644     5240      `
+/178            0           0     0     644     12560     `
+/192            0           0     0     644     6296      `

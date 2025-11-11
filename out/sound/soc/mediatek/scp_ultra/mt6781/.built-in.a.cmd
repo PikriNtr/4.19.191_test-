@@ -1,0 +1,1 @@
+cmd_sound/soc/mediatek/scp_ultra/mt6781/built-in.a :=  rm -f sound/soc/mediatek/scp_ultra/mt6781/built-in.a; aarch64-linux-gnu-ar rcSTPD sound/soc/mediatek/scp_ultra/mt6781/built-in.a sound/soc/mediatek/scp_ultra/mt6781/mtk-scp-ultra-platform-mem-control.o

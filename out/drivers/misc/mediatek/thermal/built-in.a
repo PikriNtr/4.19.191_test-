@@ -1,0 +1,76 @@
+!<thin>
+//                                              1192      `
+mtk_thermal_monitor.o/
+mtk_cooler_shutdown.o/
+mtk_cooler_backlight.o/
+mtk_cooler_kshutdown.o/
+mtk_cooler_cam.o/
+common/mtk_thermal_platform.o/
+common/ap_thermal_limit.o/
+common/thermal_zones/mtk_ts_battery.o/
+common/thermal_zones/mtk_ts_bts.o/
+common/thermal_zones/mtk_ts_btsmdpa.o/
+common/thermal_zones/mtk_ts_cpu_noBank.o/
+common/thermal_zones/mtk_ts_pa.o/
+common/thermal_zones/mtk_ts_pa_thput.o/
+common/thermal_zones/mtk_ts_pmic.o/
+common/thermal_zones/mtk_ts_charger_v1.o/
+common/thermal_zones/mtk_ts_wmt.o/
+common/thermal_zones/mtk_tsAll.o/
+common/thermal_zones/mtk_ts_imgsensor.o/
+common/coolers/mtk_ta.o/
+common/coolers/mtk_cooler_mutt.o/
+common/coolers/mtk_cooler_bcct_v2.o/
+common/coolers/mtk_cooler_bcct_2nd.o/
+common/coolers/mtk_cooler_atm.o/
+common/coolers/mtk_cooler_dtm.o/
+common/coolers/mtk_cooler_sysrst.o/
+common/coolers/mtk_cooler_VR_FPS.o/
+common/coolers/mtk_cooler_mutt_gen97.o/
+common/mtk_thermal_timer.o/
+mt6781/src/mtk_lvts_tc.o/
+mt6781/src/mtk_tc_wrapper.o/
+mt6781/src/mtk_thermal_ipi.o/
+mt6781/src/mtk_pmic_efuse.o/
+mt6781/src/mtk_ts_6366vcore.o/
+mt6781/src/mtk_ts_6366vproc.o/
+mt6781/src/mtk_ts_6366vgpu.o/
+mt6781/src/mtk_ts_6366tsx.o/
+mt6781/src/mtk_ts_6366dcxo.o/
+/0              0           0     0     644     65240     `
+/23             0           0     0     644     16528     `
+/46             0           0     0     644     6280      `
+/70             0           0     0     644     6976      `
+/94             0           0     0     644     19248     `
+/112            0           0     0     644     17224     `
+/143            0           0     0     644     16232     `
+/170            0           0     0     644     19856     `
+/209            0           0     0     644     26256     `
+/244            0           0     0     644     28440     `
+/283            0           0     0     644     68264     `
+/325            0           0     0     644     24256     `
+/359            0           0     0     644     25432     `
+/399            0           0     0     644     32016     `
+/435            0           0     0     644     21072     `
+/477            0           0     0     644     48896     `
+/512            0           0     0     644     91560     `
+/546            0           0     0     644     168496    `
+/587            0           0     0     644     12008     `
+/612            0           0     0     644     29056     `
+/646            0           0     0     644     47504     `
+/683            0           0     0     644     42600     `
+/721            0           0     0     644     99744     `
+/754            0           0     0     644     11608     `
+/787            0           0     0     644     8176      `
+/823            0           0     0     644     9352      `
+/859            0           0     0     644     44720     `
+/899            0           0     0     644     11960     `
+/927            0           0     0     644     79920     `
+/953            0           0     0     644     19552     `
+/982            0           0     0     644     14640     `
+/1012           0           0     0     644     26144     `
+/1041           0           0     0     644     25408     `
+/1072           0           0     0     644     25408     `
+/1103           0           0     0     644     25368     `
+/1133           0           0     0     644     25328     `
+/1162           0           0     0     644     25368     `

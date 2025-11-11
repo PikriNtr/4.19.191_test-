@@ -1,0 +1,1 @@
+cmd_sound/soc/mediatek/scp_ultra/audio_ipi/built-in.a :=  rm -f sound/soc/mediatek/scp_ultra/audio_ipi/built-in.a; aarch64-linux-gnu-ar rcSTPD sound/soc/mediatek/scp_ultra/audio_ipi/built-in.a sound/soc/mediatek/scp_ultra/audio_ipi/ultra_ipi.o

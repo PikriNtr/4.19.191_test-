@@ -1,0 +1,1 @@
+cmd_drivers/input/keyboard/mediatek/mt6781/built-in.a :=  rm -f drivers/input/keyboard/mediatek/mt6781/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/input/keyboard/mediatek/mt6781/built-in.a drivers/input/keyboard/mediatek/mt6781/hal_kpd.o

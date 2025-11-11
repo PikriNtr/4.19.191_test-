@@ -1,0 +1,56 @@
+!<thin>
+//                                              694       `
+battery/mtk_battery.o/
+battery/mtk_power_misc.o/
+battery/mtk_gauge_coulomb_service.o/
+battery/mtk_gauge_class.o/
+battery/mtk_battery_recovery.o/
+battery/mtk_battery_core.o/
+battery/bq27z561.o/
+charger/charger_class.o/
+charger/mtk_charger.o/
+charger/mtk_switch_charging.o/
+charger/mtk_pdc_intf.o/
+charger/mtk_chg_type_det.o/
+charger/mtk_pe40_intf.o/
+charger/mtk_linear_charging.o/
+charger/adapter_class.o/
+charger/mtk_pd_adapter.o/
+charger/mtk_switch_charging2.o/
+charger/mtk_intf.o/
+charger/mtk_pe40.o/
+charger/mtk_pdc.o/
+charger/syv690.o/
+charger/sc8551_2.o/
+charger/sc8551_3.o/
+charger/ln8000_charger.o/
+charger/ln8000_charger_2.o/
+charger/pd_policy_manager.o/
+misc/mtk_gauge_time_service.o/
+/0              0           0     0     644     163328    `
+/23             0           0     0     644     15824     `
+/49             0           0     0     644     10344     `
+/86             0           0     0     644     19120     `
+/113            0           0     0     644     84496     `
+/145            0           0     0     644     371808    `
+/173            0           0     0     644     47712     `
+/193            0           0     0     644     81760     `
+/218            0           0     0     644     148128    `
+/241            0           0     0     644     18080     `
+/272            0           0     0     644     13992     `
+/296            0           0     0     644     33872     `
+/324            0           0     0     644     24184     `
+/349            0           0     0     644     11480     `
+/380            0           0     0     644     37432     `
+/405            0           0     0     644     29712     `
+/431            0           0     0     644     30840     `
+/463            0           0     0     644     7832      `
+/483            0           0     0     644     24336     `
+/503            0           0     0     644     14464     `
+/522            0           0     0     644     76336     `
+/540            0           0     0     644     88552     `
+/560            0           0     0     644     65592     `
+/580            0           0     0     644     62120     `
+/606            0           0     0     644     62968     `
+/634            0           0     0     644     53136     `
+/663            0           0     0     644     11808     `

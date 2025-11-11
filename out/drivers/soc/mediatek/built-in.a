@@ -1,0 +1,29 @@
+!<thin>
+//                                              228       `
+mtk-pm-qos.o/
+mtk-cmdq-helper.o/
+mtk-infracfg.o/
+mtk-scpsys-ext.o/
+mtk-pmic-wrap_v1.o/
+mtk-scpsys.o/
+devapc/devapc-mtk-common.o/
+devapc/devapc-mt6781.o/
+devmpu/devmpu.o/
+mtk-mbox.o/
+mtk-lpm.o/
+mtk-socinfo.o/
+mtk_tinysys_ipi.o/
+
+/0              0           0     0     644     44816     `
+/14             0           0     0     644     113296    `
+/33             0           0     0     644     2504      `
+/49             0           0     0     644     3936      `
+/67             0           0     0     644     80728     `
+/87             0           0     0     644     47288     `
+/101            0           0     0     644     37320     `
+/129            0           0     0     644     43808     `
+/153            0           0     0     644     19336     `
+/170            0           0     0     644     38440     `
+/182            0           0     0     644     5856      `
+/193            0           0     0     644     3616      `
+/208            0           0     0     644     23048     `

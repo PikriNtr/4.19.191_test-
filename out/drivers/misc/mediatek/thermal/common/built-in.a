@@ -1,0 +1,48 @@
+!<thin>
+//                                              654       `
+mtk_thermal_platform.o/
+ap_thermal_limit.o/
+thermal_zones/mtk_ts_battery.o/
+thermal_zones/mtk_ts_bts.o/
+thermal_zones/mtk_ts_btsmdpa.o/
+thermal_zones/mtk_ts_cpu_noBank.o/
+thermal_zones/mtk_ts_pa.o/
+thermal_zones/mtk_ts_pa_thput.o/
+thermal_zones/mtk_ts_pmic.o/
+thermal_zones/mtk_ts_charger_v1.o/
+thermal_zones/mtk_ts_wmt.o/
+thermal_zones/mtk_tsAll.o/
+thermal_zones/mtk_ts_imgsensor.o/
+coolers/mtk_ta.o/
+coolers/mtk_cooler_mutt.o/
+coolers/mtk_cooler_bcct_v2.o/
+coolers/mtk_cooler_bcct_2nd.o/
+coolers/mtk_cooler_atm.o/
+coolers/mtk_cooler_dtm.o/
+coolers/mtk_cooler_sysrst.o/
+coolers/mtk_cooler_VR_FPS.o/
+coolers/mtk_cooler_mutt_gen97.o/
+mtk_thermal_timer.o/
+/0              0           0     0     644     17224     `
+/24             0           0     0     644     16232     `
+/44             0           0     0     644     19856     `
+/76             0           0     0     644     26256     `
+/104            0           0     0     644     28440     `
+/136            0           0     0     644     68264     `
+/171            0           0     0     644     24256     `
+/198            0           0     0     644     25432     `
+/231            0           0     0     644     32016     `
+/260            0           0     0     644     21072     `
+/295            0           0     0     644     48896     `
+/323            0           0     0     644     91560     `
+/350            0           0     0     644     168496    `
+/384            0           0     0     644     12008     `
+/402            0           0     0     644     29056     `
+/429            0           0     0     644     47504     `
+/459            0           0     0     644     42600     `
+/490            0           0     0     644     99744     `
+/516            0           0     0     644     11608     `
+/542            0           0     0     644     8176      `
+/571            0           0     0     644     9352      `
+/600            0           0     0     644     44720     `
+/633            0           0     0     644     11960     `

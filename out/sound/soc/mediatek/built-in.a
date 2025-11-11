@@ -1,0 +1,76 @@
+!<thin>
+//                                              1120      `
+scp_ultra/audio_ipi/ultra_ipi.o/
+scp_ultra/mt6781/mtk-scp-ultra-platform-mem-control.o/
+scp_ultra/mtk-scp-ultra-common.o/
+scp_ultra/mtk-scp-ultra-pcm.o/
+scp_ultra/mtk-scp-ultra-mem-control.o/
+scp_ultra/mtk-scp-ultra_dump.o/
+scp_ultra/mtk-scp-ultra-platform-driver.o/
+audio_dsp/mt6781/dsp-platform-mem-control.o/
+audio_dsp/v2/audio_buf.o/
+audio_dsp/v2/mtk-dsp-dai.o/
+audio_dsp/v2/mtk-dsp-pcm.o/
+audio_dsp/v2/mtk-dsp-common.o/
+audio_dsp/v2/mtk-dsp-platform-driver.o/
+audio_dsp/v2/mtk-dsp-mem-control.o/
+common_int/mtk-auddrv-devtree-parser.o/
+common_int/mtk-soc-offload-common.o/
+common/mtk-mmap-ion.o/
+common/mtk-afe-platform-driver.o/
+common/mtk-afe-fe-dai.o/
+common/mtk-sram-manager.o/
+common/mtk-sp-pcm-ops.o/
+common/mtk-afe-debug.o/
+common/mtk-sp-spk-amp.o/
+common/mtk-usip.o/
+common/mtk-btcvsd.o/
+mt6781/mt6781-afe-pcm.o/
+mt6781/mt6781-afe-clk.o/
+mt6781/mt6781-afe-gpio.o/
+mt6781/mt6781-dai-adda.o/
+mt6781/mt6781-afe-control.o/
+mt6781/mt6781-dai-i2s.o/
+mt6781/mt6781-dai-hw-gain.o/
+mt6781/mt6781-dai-pcm.o/
+mt6781/mt6781-dai-src.o/
+mt6781/mt6781-dai-hostless.o/
+mt6781/mt6781-misc-control.o/
+mt6781/mt6781-mt6366.o/
+/0              0           0     0     644     3936      `
+/33             0           0     0     644     1504      `
+/88             0           0     0     644     5464      `
+/122            0           0     0     644     5440      `
+/153            0           0     0     644     7056      `
+/192            0           0     0     644     17960     `
+/224            0           0     0     644     17824     `
+/267            0           0     0     644     6136      `
+/312            0           0     0     644     17352     `
+/338            0           0     0     644     6544      `
+/366            0           0     0     644     9560      `
+/394            0           0     0     644     14440     `
+/425            0           0     0     644     47680     `
+/465            0           0     0     644     23016     `
+/501            0           0     0     644     5736      `
+/541            0           0     0     644     26712     `
+/578            0           0     0     644     4832      `
+/601            0           0     0     644     12328     `
+/635            0           0     0     644     37056     `
+/660            0           0     0     644     9672      `
+/687            0           0     0     644     2744      `
+/712            0           0     0     644     7160      `
+/736            0           0     0     644     22928     `
+/761            0           0     0     644     8696      `
+/780            0           0     0     644     30512     `
+/801            0           0     0     644     111936    `
+/826            0           0     0     644     25944     `
+/851            0           0     0     644     6400      `
+/877            0           0     0     644     47376     `
+/903            0           0     0     644     10840     `
+/932            0           0     0     644     73104     `
+/957            0           0     0     644     11440     `
+/986            0           0     0     644     24000     `
+/1011           0           0     0     644     31944     `
+/1036           0           0     0     644     16608     `
+/1066           0           0     0     644     137064    `
+/1096           0           0     0     644     47288     `

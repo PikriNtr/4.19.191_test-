@@ -1,0 +1,203 @@
+!<thin>
+//                                              1680      `
+core.o/
+nf_log.o/
+nf_queue.o/
+nf_sockopt.o/
+utils.o/
+nfnetlink.o/
+nfnetlink_queue.o/
+nfnetlink_log.o/
+nf_conntrack_core.o/
+nf_conntrack_standalone.o/
+nf_conntrack_expect.o/
+nf_conntrack_helper.o/
+nf_conntrack_proto.o/
+nf_conntrack_proto_generic.o/
+nf_conntrack_proto_tcp.o/
+nf_conntrack_proto_udp.o/
+nf_conntrack_proto_icmp.o/
+nf_conntrack_extend.o/
+nf_conntrack_acct.o/
+nf_conntrack_seqadj.o/
+nf_conntrack_proto_icmpv6.o/
+nf_conntrack_ecache.o/
+nf_conntrack_proto_dccp.o/
+nf_conntrack_proto_sctp.o/
+nf_conntrack_proto_gre.o/
+nf_conntrack_netlink.o/
+nf_conntrack_amanda.o/
+nf_conntrack_ftp.o/
+nf_conntrack_h323_main.o/
+nf_conntrack_h323_asn1.o/
+nf_conntrack_irc.o/
+nf_conntrack_broadcast.o/
+nf_conntrack_netbios_ns.o/
+nf_conntrack_pptp.o/
+nf_conntrack_sane.o/
+nf_conntrack_tftp.o/
+nf_nat_core.o/
+nf_nat_proto_unknown.o/
+nf_nat_proto_common.o/
+nf_nat_proto_udp.o/
+nf_nat_proto_tcp.o/
+nf_nat_helper.o/
+nf_nat_proto_dccp.o/
+nf_nat_proto_sctp.o/
+nf_nat_redirect.o/
+nf_nat_amanda.o/
+nf_nat_ftp.o/
+nf_nat_irc.o/
+nf_nat_tftp.o/
+nf_conncount.o/
+x_tables.o/
+xt_tcpudp.o/
+xt_mark.o/
+xt_connmark.o/
+xt_nat.o/
+xt_CLASSIFY.o/
+xt_CONNSECMARK.o/
+xt_CT.o/
+xt_HL.o/
+xt_NETMAP.o/
+xt_NFLOG.o/
+xt_NFQUEUE.o/
+xt_REDIRECT.o/
+xt_SECMARK.o/
+xt_TPROXY.o/
+xt_TCPMSS.o/
+xt_TRACE.o/
+xt_IDLETIMER.o/
+xt_bpf.o/
+xt_comment.o/
+xt_connbytes.o/
+xt_connlimit.o/
+xt_conntrack.o/
+xt_ecn.o/
+xt_esp.o/
+xt_hashlimit.o/
+xt_helper.o/
+xt_hl.o/
+xt_iprange.o/
+xt_l2tp.o/
+xt_length.o/
+xt_limit.o/
+xt_mac.o/
+xt_multiport.o/
+xt_owner.o/
+xt_physdev.o/
+xt_pkttype.o/
+xt_policy.o/
+xt_quota.o/
+xt_quota2.o/
+xt_realm.o/
+xt_recent.o/
+xt_sctp.o/
+xt_socket.o/
+xt_state.o/
+xt_statistic.o/
+xt_string.o/
+xt_tcpmss.o/
+xt_time.o/
+xt_u32.o/
+
+/0              0           0     0     644     27696     `
+/8              0           0     0     644     28552     `
+/18             0           0     0     644     11824     `
+/30             0           0     0     644     9760      `
+/44             0           0     0     644     7272      `
+/53             0           0     0     644     18784     `
+/66             0           0     0     644     27088     `
+/85             0           0     0     644     21248     `
+/102            0           0     0     644     85624     `
+/123            0           0     0     644     8792      `
+/150            0           0     0     644     27264     `
+/173            0           0     0     644     28072     `
+/196            0           0     0     644     36264     `
+/218            0           0     0     644     2552      `
+/248            0           0     0     644     19568     `
+/274            0           0     0     644     11152     `
+/300            0           0     0     644     6640      `
+/327            0           0     0     644     7680      `
+/350            0           0     0     644     5320      `
+/371            0           0     0     644     9096      `
+/394            0           0     0     644     6536      `
+/423            0           0     0     644     15184     `
+/446            0           0     0     644     13136     `
+/473            0           0     0     644     14512     `
+/500            0           0     0     644     11456     `
+/526            0           0     0     644     56264     `
+/550            0           0     0     644     8664      `
+/573            0           0     0     644     14512     `
+/593            0           0     0     644     34912     `
+/619            0           0     0     644     41768     `
+/645            0           0     0     644     11952     `
+/665            0           0     0     644     2856      `
+/691            0           0     0     644     3984      `
+/718            0           0     0     644     14160     `
+/739            0           0     0     644     9440      `
+/760            0           0     0     644     9520      `
+/781            0           0     0     644     36208     `
+/796            0           0     0     644     1256      `
+/820            0           0     0     644     4664      `
+/843            0           0     0     644     2416      `
+/863            0           0     0     644     1840      `
+/883            0           0     0     644     6904      `
+/900            0           0     0     644     1848      `
+/921            0           0     0     644     2544      `
+/942            0           0     0     644     5232      `
+/961            0           0     0     644     4080      `
+/978            0           0     0     644     5344      `
+/992            0           0     0     644     5000      `
+/1006           0           0     0     644     3248      `
+/1021           0           0     0     644     24464     `
+/1037           0           0     0     644     87280     `
+/1049           0           0     0     644     5416      `
+/1062           0           0     0     644     3384      `
+/1073           0           0     0     644     6720      `
+/1088           0           0     0     644     8240      `
+/1098           0           0     0     644     2920      `
+/1113           0           0     0     644     5816      `
+/1131           0           0     0     644     9672      `
+/1140           0           0     0     644     3824      `
+/1149           0           0     0     644     5112      `
+/1162           0           0     0     644     3744      `
+/1174           0           0     0     644     8168      `
+/1188           0           0     0     644     3928      `
+/1203           0           0     0     644     7952      `
+/1217           0           0     0     644     7488      `
+/1230           0           0     0     644     7824      `
+/1243           0           0     0     644     3296      `
+/1255           0           0     0     644     14544     `
+/1271           0           0     0     644     6752      `
+/1281           0           0     0     644     2736      `
+/1295           0           0     0     644     4440      `
+/1311           0           0     0     644     4016      `
+/1327           0           0     0     644     5936      `
+/1343           0           0     0     644     5288      `
+/1353           0           0     0     644     3536      `
+/1363           0           0     0     644     24360     `
+/1379           0           0     0     644     4152      `
+/1392           0           0     0     644     3160      `
+/1401           0           0     0     644     3504      `
+/1415           0           0     0     644     8688      `
+/1426           0           0     0     644     3072      `
+/1439           0           0     0     644     5704      `
+/1451           0           0     0     644     2816      `
+/1461           0           0     0     644     4040      `
+/1477           0           0     0     644     3648      `
+/1489           0           0     0     644     4376      `
+/1503           0           0     0     644     2832      `
+/1517           0           0     0     644     5088      `
+/1530           0           0     0     644     3504      `
+/1542           0           0     0     644     12008     `
+/1555           0           0     0     644     2760      `
+/1567           0           0     0     644     21872     `
+/1580           0           0     0     644     4440      `
+/1591           0           0     0     644     8320      `
+/1604           0           0     0     644     3928      `
+/1616           0           0     0     644     3992      `
+/1632           0           0     0     644     3352      `
+/1645           0           0     0     644     3696      `
+/1658           0           0     0     644     7216      `
+/1669           0           0     0     644     4048      `

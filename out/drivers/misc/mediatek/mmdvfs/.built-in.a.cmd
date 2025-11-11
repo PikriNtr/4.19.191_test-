@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/mmdvfs/built-in.a :=  rm -f drivers/misc/mediatek/mmdvfs/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/mmdvfs/built-in.a drivers/misc/mediatek/mmdvfs/swpm_me.o drivers/misc/mediatek/mmdvfs/mmqos.o drivers/misc/mediatek/mmdvfs/mmdvfs.o drivers/misc/mediatek/mmdvfs/mt6853/built-in.a

@@ -1,0 +1,17 @@
+!<thin>
+//                                              198       `
+audio_ipi/ultra_ipi.o/
+mt6781/mtk-scp-ultra-platform-mem-control.o/
+mtk-scp-ultra-common.o/
+mtk-scp-ultra-pcm.o/
+mtk-scp-ultra-mem-control.o/
+mtk-scp-ultra_dump.o/
+mtk-scp-ultra-platform-driver.o/
+
+/0              0           0     0     644     3936      `
+/23             0           0     0     644     1504      `
+/68             0           0     0     644     5464      `
+/92             0           0     0     644     5440      `
+/113            0           0     0     644     7056      `
+/142            0           0     0     644     17960     `
+/164            0           0     0     644     17824     `

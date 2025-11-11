@@ -1,0 +1,34 @@
+!<thin>
+//                                              278       `
+core/fb_cmdline.o/
+core/fb_notify.o/
+core/fbmem.o/
+core/fbmon.o/
+core/fbcmap.o/
+core/fbsysfs.o/
+core/modedb.o/
+core/fbcvt.o/
+core/fb_defio.o/
+core/cfbfillrect.o/
+core/cfbcopyarea.o/
+core/cfbimgblt.o/
+core/sysfillrect.o/
+core/syscopyarea.o/
+core/sysimgblt.o/
+core/fb_sys_fops.o/
+/0              0           0     0     644     5552      `
+/19             0           0     0     644     4648      `
+/37             0           0     0     644     66944     `
+/51             0           0     0     644     19120     `
+/65             0           0     0     644     13832     `
+/80             0           0     0     644     13824     `
+/96             0           0     0     644     28424     `
+/111            0           0     0     644     4424      `
+/125            0           0     0     644     11480     `
+/142            0           0     0     644     8656      `
+/162            0           0     0     644     11344     `
+/182            0           0     0     644     4704      `
+/200            0           0     0     644     5264      `
+/220            0           0     0     644     3800      `
+/240            0           0     0     644     4608      `
+/258            0           0     0     644     3792      `

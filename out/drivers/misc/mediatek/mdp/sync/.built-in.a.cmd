@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/mdp/sync/built-in.a :=  rm -f drivers/misc/mediatek/mdp/sync/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/mdp/sync/built-in.a drivers/misc/mediatek/mdp/sync/mdp_fence.o

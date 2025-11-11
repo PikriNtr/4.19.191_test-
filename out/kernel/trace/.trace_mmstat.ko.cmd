@@ -1,0 +1,1 @@
+cmd_kernel/trace/trace_mmstat.ko := aarch64-linux-gnu-ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments -T ../scripts/module-common.lds -T ../arch/arm64/kernel/module.lds  --build-id  -o kernel/trace/trace_mmstat.ko kernel/trace/trace_mmstat.o kernel/trace/trace_mmstat.mod.o ;  true

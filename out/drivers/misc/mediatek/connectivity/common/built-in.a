@@ -1,0 +1,106 @@
+!<thin>
+//                                              1688      `
+common_detect/wmt_detect_pwr.o/
+common_detect/wmt_detect.o/
+common_detect/sdio_detect.o/
+common_detect/mtk_wcn_stub_alps.o/
+common_detect/wmt_gpio.o/
+common_detect/drv_init/fm_drv_init.o/
+common_detect/drv_init/conn_drv_init.o/
+common_detect/drv_init/bluetooth_drv_init.o/
+common_detect/drv_init/wlan_drv_init.o/
+common_detect/drv_init/common_drv_init.o/
+common_detect/drv_init/gps_drv_init.o/
+common_main/platform/mt6781.o/
+common_main/platform/mt6781_dbg.o/
+common_main/platform/mt6781_pos_gen.o/
+common_main/platform/wmt_plat_alps.o/
+common_main/platform/mtk_wcn_consys_hw.o/
+common_main/platform/mtk_wcn_dump_util.o/
+common_main/platform/mtk_wcn_cmb_hw.o/
+common_main/core/wmt_ic_6628.o/
+common_main/core/wmt_conf.o/
+common_main/core/stp_core.o/
+common_main/core/wmt_ctrl.o/
+common_main/core/wmt_func.o/
+common_main/core/wmt_core.o/
+common_main/core/psm_core.o/
+common_main/core/wmt_ic_soc.o/
+common_main/core/wmt_lib.o/
+common_main/core/wmt_ic_6620.o/
+common_main/core/stp_exp.o/
+common_main/core/wmt_ic_6632.o/
+common_main/core/wmt_exp.o/
+common_main/core/btm_core.o/
+common_main/core/wmt_ic_6630.o/
+common_main/linux/hif_sdio.o/
+common_main/linux/stp_dbg_soc.o/
+common_main/linux/stp_dbg_combo.o/
+common_main/linux/osal.o/
+common_main/linux/wmt_dev.o/
+common_main/linux/stp_sdio.o/
+common_main/linux/bgw_desense.o/
+common_main/linux/wmt_idc.o/
+common_main/linux/stp_uart.o/
+common_main/linux/wmt_dbg.o/
+common_main/linux/stp_dbg.o/
+common_main/linux/wmt_user_proc.o/
+common_main/linux/wmt_proc_dbg.o/
+common_main/linux/wmt_alarm.o/
+common_main/linux/fw_log_wmt.o/
+common_main/linux/stp_btif.o/
+debug_utility/ring.o/
+debug_utility/ring_emi.o/
+debug_utility/connsys_debug_utility.o/
+/0              0           0     0     644     12960     `
+/32             0           0     0     644     12600     `
+/60             0           0     0     644     9616      `
+/89             0           0     0     644     20464     `
+/124            0           0     0     644     17576     `
+/150            0           0     0     644     1936      `
+/188            0           0     0     644     3032      `
+/228            0           0     0     644     2024      `
+/273            0           0     0     644     4032      `
+/313            0           0     0     644     3024      `
+/355            0           0     0     644     1992      `
+/394            0           0     0     644     68368     `
+/425            0           0     0     644     27960     `
+/460            0           0     0     644     21968     `
+/499            0           0     0     644     46168     `
+/537            0           0     0     644     53864     `
+/579            0           0     0     644     4368      `
+/621            0           0     0     644     8536      `
+/660            0           0     0     644     38480     `
+/692            0           0     0     644     22768     `
+/721            0           0     0     644     110480    `
+/750            0           0     0     644     38256     `
+/779            0           0     0     644     23360     `
+/808            0           0     0     644     142880    `
+/837            0           0     0     644     82144     `
+/866            0           0     0     644     92584     `
+/897            0           0     0     644     111808    `
+/925            0           0     0     644     36808     `
+/957            0           0     0     644     15000     `
+/985            0           0     0     644     36456     `
+/1017           0           0     0     644     48912     `
+/1045           0           0     0     644     26952     `
+/1074           0           0     0     644     35280     `
+/1106           0           0     0     644     105448    `
+/1136           0           0     0     644     19264     `
+/1169           0           0     0     644     8024      `
+/1204           0           0     0     644     39192     `
+/1230           0           0     0     644     62472     `
+/1259           0           0     0     644     90784     `
+/1289           0           0     0     644     2776      `
+/1322           0           0     0     644     8024      `
+/1351           0           0     0     644     14080     `
+/1381           0           0     0     644     55024     `
+/1410           0           0     0     644     83976     `
+/1439           0           0     0     644     7648      `
+/1474           0           0     0     644     14816     `
+/1508           0           0     0     644     5984      `
+/1539           0           0     0     644     9096      `
+/1571           0           0     0     644     11000     `
+/1601           0           0     0     644     3016      `
+/1623           0           0     0     644     4440      `
+/1649           0           0     0     644     36232     `

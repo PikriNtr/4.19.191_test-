@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/base/power/mdpm_v2/built-in.a :=  rm -f drivers/misc/mediatek/base/power/mdpm_v2/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/base/power/mdpm_v2/built-in.a drivers/misc/mediatek/base/power/mdpm_v2/mtk_mdpm_common.o drivers/misc/mediatek/base/power/mdpm_v2/mt6781/built-in.a

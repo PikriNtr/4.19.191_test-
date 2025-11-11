@@ -1,0 +1,17 @@
+!<thin>
+//                                              150       `
+../mt6781/dsp-platform-mem-control.o/
+audio_buf.o/
+mtk-dsp-dai.o/
+mtk-dsp-pcm.o/
+mtk-dsp-common.o/
+mtk-dsp-platform-driver.o/
+mtk-dsp-mem-control.o/
+
+/0              0           0     0     644     6136      `
+/38             0           0     0     644     17352     `
+/51             0           0     0     644     6544      `
+/66             0           0     0     644     9560      `
+/81             0           0     0     644     14440     `
+/99             0           0     0     644     47680     `
+/126            0           0     0     644     23016     `

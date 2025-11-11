@@ -1,0 +1,1 @@
+cmd_drivers/media/platform/mtk-jpeg/built-in.a :=  rm -f drivers/media/platform/mtk-jpeg/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/media/platform/mtk-jpeg/built-in.a drivers/media/platform/mtk-jpeg/mtk_jpeg_core.o drivers/media/platform/mtk-jpeg/mtk_jpeg_enc_hw.o drivers/media/platform/mtk-jpeg/mtk_jpeg_dec_hw.o drivers/media/platform/mtk-jpeg/mtk_jpeg_dec_parse.o

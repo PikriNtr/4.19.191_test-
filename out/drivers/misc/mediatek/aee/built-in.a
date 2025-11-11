@@ -1,0 +1,26 @@
+!<thin>
+//                                              260       `
+aed/aed-main.o/
+aed/aee-common.o/
+aed/reboot-reason.o/
+mrdump/mboot_params.o/
+mrdump/mrdump_control.o/
+mrdump/mrdump_hw.o/
+mrdump/mrdump_full.o/
+mrdump/mrdump_mini.o/
+mrdump/mrdump_panic.o/
+mrdump/mrdump_helper.o/
+mrdump/mrdump_arm64.o/
+hangdet/aee_hangdet.o/
+/0              0           0     0     644     55400     `
+/16             0           0     0     644     15184     `
+/34             0           0     0     644     10816     `
+/55             0           0     0     644     165872    `
+/78             0           0     0     644     4736      `
+/103            0           0     0     644     2376      `
+/123            0           0     0     644     4656      `
+/145            0           0     0     644     23032     `
+/167            0           0     0     644     11360     `
+/190            0           0     0     644     6592      `
+/214            0           0     0     644     840       `
+/237            0           0     0     644     31616     `

@@ -1,0 +1,16 @@
+!<thin>
+//                                              160       `
+helio-dvfsrc-qos.o/
+helio-dvfsrc-sysfs.o/
+helio-dvfsrc-opp.o/
+helio-dvfsrc-opp-v6781.o/
+helio-dvfsrc-v6781.o/
+helio-dvfsrc-ip-v2.o/
+helio-dvfsrc-smc-control.o/
+/0              0           0     0     644     16496     `
+/20             0           0     0     644     15368     `
+/42             0           0     0     644     4664      `
+/62             0           0     0     644     9024      `
+/88             0           0     0     644     17448     `
+/110            0           0     0     644     28192     `
+/132            0           0     0     644     2336      `

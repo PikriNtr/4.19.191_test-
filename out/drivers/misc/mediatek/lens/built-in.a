@@ -1,0 +1,134 @@
+!<thin>
+//                                              2530      `
+mtk/main/main_lens.o/
+mtk/main/common/fp5510e2af/FP5510E2AF.o/
+mtk/main/common/bu6424af/BU6424AF.o/
+mtk/main/common/bu6429af/BU6429AF.o/
+mtk/main/common/bu64748af/bu64748_function.o/
+mtk/main/common/bu64748af/bu64748af.o/
+mtk/main/common/dw9714af/DW9714AF.o/
+mtk/main/common/dw9800waf/DW9800WAF.o/
+mtk/main/common/dw9800vaf/DW9800VAF.o/
+mtk/main/common/dw9814af/DW9814AF.o/
+mtk/main/common/dw9718af/DW9718AF.o/
+mtk/main/common/dw9718saf/DW9718SAF.o/
+mtk/main/common/dw9718taf/DW9718TAF.o/
+mtk/main/common/dw9719taf/DW9719TAF.o/
+mtk/main/common/dw9763af/DW9763AF.o/
+mtk/main/common/dw9839af/DW9839AF.o/
+mtk/main/common/gt9764af/GT9764AF.o/
+mtk/main/common/lc898212af/LC898212AF.o/
+mtk/main/common/lc898212xdaf/LC898212XDAF.o/
+mtk/main/common/lc898212xdaf/AfInter.o/
+mtk/main/common/lc898212xdaf/AfInit.o/
+mtk/main/common/lc898212xdaf/AfSTMV.o/
+mtk/main/common/lc898214af/LC898214AF.o/
+mtk/main/common/lc898217af/LC898217AF.o/
+mtk/main/common/lc898217afa/LC898217AFA.o/
+mtk/main/common/lc898217afb/LC898217AFB.o/
+mtk/main/common/lc898217afc/LC898217AFC.o/
+mtk/main/common/lc898229af/LC898229AF.o/
+mtk/main/common/lc898122af/LC898122AF.o/
+mtk/main/common/lc898122af/OisCmd.o/
+mtk/main/common/lc898122af/OisIni.o/
+mtk/main/common/wv511aaf/WV511AAF.o/
+mtk/main/common/ak7371af/AK7371AF.o/
+mtk/main/common/bu63169af/BU63169AF.o/
+mtk/main/common/bu63169af/OIS_func.o/
+mtk/main/common/bu63169af/OIS_main.o/
+mtk/main/common/bu63169af/OIS_user.o/
+mtk/main/common/bu64253gwzaf/BU64253GWZAF.o/
+mtk/main/common/gt9768af/GT9768AF.o/
+mtk/main/common/gt9772af/GT9772AF.o/
+mtk/main2/main2_lens.o/
+mtk/main2/common/ak7371af/AK7371AF.o/
+mtk/main2/common/ak7374af/AK7374AF.o/
+mtk/main2/common/bu64748af/bu64748_function.o/
+mtk/main2/common/bu64748af/bu64748af.o/
+mtk/main2/common/lc898212xdaf_f/LC89821x_STMV.o/
+mtk/main2/common/lc898212xdaf_f/LC898212XDAF_F.o/
+mtk/main2/common/lc898217af/LC898217AF.o/
+mtk/main2/common/lc898217afa/LC898217AFA.o/
+mtk/main2/common/lc898217afb/LC898217AFB.o/
+mtk/main2/common/lc898217afc/LC898217AFC.o/
+mtk/main2/common/dw9718taf/DW9718TAF.o/
+mtk/main2/common/gt9772af/GT9772AF.o/
+mtk/main3/main3_lens.o/
+mtk/main3/common/bu24253af/BU24253AF.o/
+mtk/main3/common/gt9772af/GT9772AF.o/
+mtk/sub2/sub2_lens.o/
+mtk/sub/sub_lens.o/
+mtk/sub/common/bu6424af/BU6424AF.o/
+mtk/sub/common/bu6429af/BU6429AF.o/
+mtk/sub/common/dw9714af/DW9714AF.o/
+mtk/sub/common/dw9814af/DW9814AF.o/
+mtk/sub/common/dw9718af/DW9718AF.o/
+mtk/sub/common/lc898214af/LC898214AF.o/
+mtk/sub/common/wv511aaf/WV511AAF.o/
+mtk/sub/common/ak7371af/AK7371AF.o/
+/0              0           0     0     644     36256     `
+/22             0           0     0     644     7872      `
+/63             0           0     0     644     3880      `
+/100            0           0     0     644     4272      `
+/137            0           0     0     644     7152      `
+/183            0           0     0     644     8200      `
+/222            0           0     0     644     3888      `
+/259            0           0     0     644     5896      `
+/298            0           0     0     644     12264     `
+/337            0           0     0     644     4072      `
+/374            0           0     0     644     4288      `
+/411            0           0     0     644     9912      `
+/450            0           0     0     644     8056      `
+/489            0           0     0     644     4584      `
+/528            0           0     0     644     5472      `
+/565            0           0     0     644     7672      `
+/602            0           0     0     644     7480      `
+/639            0           0     0     644     11208     `
+/680            0           0     0     644     13888     `
+/725            0           0     0     644     2208      `
+/765            0           0     0     644     2840      `
+/804            0           0     0     644     2696      `
+/843            0           0     0     644     5528      `
+/884            0           0     0     644     10824     `
+/925            0           0     0     644     10832     `
+/968            0           0     0     644     10888     `
+/1011           0           0     0     644     10872     `
+/1054           0           0     0     644     8992      `
+/1095           0           0     0     644     7560      `
+/1136           0           0     0     644     26320     `
+/1173           0           0     0     644     26928     `
+/1210           0           0     0     644     4168      `
+/1247           0           0     0     644     5120      `
+/1284           0           0     0     644     16888     `
+/1323           0           0     0     644     17552     `
+/1361           0           0     0     644     3840      `
+/1399           0           0     0     644     3376      `
+/1437           0           0     0     644     6616      `
+/1482           0           0     0     644     4376      `
+/1519           0           0     0     644     7400      `
+/1556           0           0     0     644     30392     `
+/1580           0           0     0     644     5120      `
+/1618           0           0     0     644     5120      `
+/1656           0           0     0     644     7160      `
+/1703           0           0     0     644     8224      `
+/1743           0           0     0     644     4160      `
+/1792           0           0     0     644     12408     `
+/1842           0           0     0     644     10824     `
+/1884           0           0     0     644     10840     `
+/1928           0           0     0     644     10896     `
+/1972           0           0     0     644     10888     `
+/2016           0           0     0     644     9488      `
+/2056           0           0     0     644     7704      `
+/2094           0           0     0     644     27160     `
+/2118           0           0     0     644     3888      `
+/2158           0           0     0     644     7704      `
+/2196           0           0     0     644     23528     `
+/2218           0           0     0     644     21024     `
+/2238           0           0     0     644     3872      `
+/2274           0           0     0     644     3872      `
+/2310           0           0     0     644     3880      `
+/2346           0           0     0     644     4064      `
+/2382           0           0     0     644     3976      `
+/2418           0           0     0     644     5512      `
+/2458           0           0     0     644     4160      `
+/2494           0           0     0     644     4288      `

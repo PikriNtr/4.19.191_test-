@@ -1,0 +1,1 @@
+cmd_drivers/devfreq/built-in.a :=  rm -f drivers/devfreq/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/devfreq/built-in.a drivers/devfreq/devfreq.o drivers/devfreq/governor_simpleondemand.o drivers/devfreq/helio-dvfsrc-v3/built-in.a

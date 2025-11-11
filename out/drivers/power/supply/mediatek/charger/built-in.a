@@ -1,0 +1,40 @@
+!<thin>
+//                                              318       `
+charger_class.o/
+mtk_charger.o/
+mtk_switch_charging.o/
+mtk_pdc_intf.o/
+mtk_chg_type_det.o/
+mtk_pe40_intf.o/
+mtk_linear_charging.o/
+adapter_class.o/
+mtk_pd_adapter.o/
+mtk_switch_charging2.o/
+mtk_intf.o/
+mtk_pe40.o/
+mtk_pdc.o/
+syv690.o/
+sc8551_2.o/
+sc8551_3.o/
+ln8000_charger.o/
+ln8000_charger_2.o/
+pd_policy_manager.o/
+/0              0           0     0     644     81760     `
+/17             0           0     0     644     148128    `
+/32             0           0     0     644     18080     `
+/55             0           0     0     644     13992     `
+/71             0           0     0     644     33872     `
+/91             0           0     0     644     24184     `
+/108            0           0     0     644     11480     `
+/131            0           0     0     644     37432     `
+/148            0           0     0     644     29712     `
+/166            0           0     0     644     30840     `
+/190            0           0     0     644     7832      `
+/202            0           0     0     644     24336     `
+/214            0           0     0     644     14464     `
+/225            0           0     0     644     76336     `
+/235            0           0     0     644     88552     `
+/247            0           0     0     644     65592     `
+/259            0           0     0     644     62120     `
+/277            0           0     0     644     62968     `
+/297            0           0     0     644     53136     `

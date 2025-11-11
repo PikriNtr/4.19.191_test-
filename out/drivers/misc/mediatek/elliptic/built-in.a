@@ -1,0 +1,10 @@
+!<thin>
+//                                              96        `
+elliptic.o/
+elliptic_mixer_controls.o/
+io_modules/mtk/elliptic_data_mtk_io.o/
+elliptic_sysfs.o/
+/0              0           0     0     644     15592     `
+/12             0           0     0     644     37216     `
+/39             0           0     0     644     7064      `
+/78             0           0     0     644     15672     `

@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/audio_ipi/mt6785/built-in.a :=  rm -f drivers/misc/mediatek/audio_ipi/mt6785/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/audio_ipi/mt6785/built-in.a drivers/misc/mediatek/audio_ipi/mt6785/audio_ipi_platform.o

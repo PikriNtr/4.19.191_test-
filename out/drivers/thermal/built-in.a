@@ -1,0 +1,17 @@
+!<thin>
+//                                              120       `
+thermal_core.o/
+thermal_sysfs.o/
+thermal_helpers.o/
+of-thermal.o/
+backward_compatible.o/
+cpu_cooling.o/
+mtk_thermal.o/
+
+/0              0           0     0     644     78520     `
+/16             0           0     0     644     20680     `
+/33             0           0     0     644     9984      `
+/52             0           0     0     644     35240     `
+/66             0           0     0     644     2152      `
+/89             0           0     0     644     15648     `
+/104            0           0     0     644     12968     `

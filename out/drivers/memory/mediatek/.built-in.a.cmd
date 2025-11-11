@@ -1,0 +1,1 @@
+cmd_drivers/memory/mediatek/built-in.a :=  rm -f drivers/memory/mediatek/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/memory/mediatek/built-in.a drivers/memory/mediatek/emicen_old.o drivers/memory/mediatek/emimpu_old.o drivers/memory/mediatek/emiisu_old.o

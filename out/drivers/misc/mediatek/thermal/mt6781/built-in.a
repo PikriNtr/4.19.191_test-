@@ -1,0 +1,20 @@
+!<thin>
+//                                              202       `
+src/mtk_lvts_tc.o/
+src/mtk_tc_wrapper.o/
+src/mtk_thermal_ipi.o/
+src/mtk_pmic_efuse.o/
+src/mtk_ts_6366vcore.o/
+src/mtk_ts_6366vproc.o/
+src/mtk_ts_6366vgpu.o/
+src/mtk_ts_6366tsx.o/
+src/mtk_ts_6366dcxo.o/
+/0              0           0     0     644     79920     `
+/19             0           0     0     644     19552     `
+/41             0           0     0     644     14640     `
+/64             0           0     0     644     26144     `
+/86             0           0     0     644     25408     `
+/110            0           0     0     644     25408     `
+/134            0           0     0     644     25368     `
+/157            0           0     0     644     25328     `
+/179            0           0     0     644     25368     `

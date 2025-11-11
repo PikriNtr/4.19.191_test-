@@ -1,0 +1,91 @@
+!<thin>
+//                                              846       `
+ccci_core.o/
+ccci_bm.o/
+ccci_modem.o/
+ccci_rtc.o/
+modem_sys1.o/
+ccci_md_clk.o/
+ccci_auxadc.o/
+fsm/ccci_fsm.o/
+fsm/ccci_fsm_ioctl.o/
+fsm/ccci_fsm_monitor.o/
+fsm/ccci_fsm_poller.o/
+fsm/ccci_fsm_scp.o/
+fsm/ccci_fsm_ee.o/
+fsm/ccci_fsm_sys.o/
+fsm/mdee_dumper_v1.o/
+fsm/mdee_dumper_v2.o/
+fsm/mdee_dumper_v3.o/
+fsm/mdee_dumper_v5.o/
+hif/ccci_hif.o/
+hif/ccci_cldma_plat.o/
+hif/ccci_hif_cldma.o/
+hif/ccci_hif_dpmaif.o/
+hif/dpmaif_drv.o/
+hif/ccci_debug_info.o/
+hif/net_speed_monitor.o/
+hif/ccci_ringbuf.o/
+hif/ccci_hif_ccif.o/
+port/port_cfg.o/
+port/port_char.o/
+port/port_ctlmsg.o/
+port/port_udc.o/
+port/port_misc.o/
+port/port_ipc.o/
+port/port_net.o/
+port/port_poller.o/
+port/port_proxy.o/
+port/port_rpc.o/
+port/port_smem.o/
+port/port_sysmsg.o/
+port/ccci_swtp.o/
+udc/udc.o/
+mt6785/ccci_platform.o/
+mt6785/ap_md_reg_dump_6781.o/
+mt6785/md_sys1_platform.o/
+
+/0              0           0     0     644     5584      `
+/13             0           0     0     644     18792     `
+/24             0           0     0     644     55696     `
+/38             0           0     0     644     7504      `
+/50             0           0     0     644     59392     `
+/64             0           0     0     644     5800      `
+/79             0           0     0     644     8104      `
+/94             0           0     0     644     39856     `
+/110            0           0     0     644     42160     `
+/132            0           0     0     644     9464      `
+/156            0           0     0     644     7776      `
+/179            0           0     0     644     12712     `
+/199            0           0     0     644     14760     `
+/218            0           0     0     644     5320      `
+/238            0           0     0     644     24096     `
+/260            0           0     0     644     32304     `
+/282            0           0     0     644     29856     `
+/304            0           0     0     644     27624     `
+/326            0           0     0     644     12920     `
+/342            0           0     0     644     12616     `
+/365            0           0     0     644     114416    `
+/387            0           0     0     644     112272    `
+/410            0           0     0     644     28328     `
+/428            0           0     0     644     4304      `
+/451            0           0     0     644     15880     `
+/476            0           0     0     644     15104     `
+/496            0           0     0     644     111656    `
+/517            0           0     0     644     51504     `
+/534            0           0     0     644     7280      `
+/552            0           0     0     644     2584      `
+/572            0           0     0     644     42768     `
+/589            0           0     0     644     8152      `
+/607            0           0     0     644     17464     `
+/624            0           0     0     644     12248     `
+/641            0           0     0     644     2256      `
+/661            0           0     0     644     64040     `
+/680            0           0     0     644     33072     `
+/697            0           0     0     644     36960     `
+/715            0           0     0     644     8272      `
+/735            0           0     0     644     14480     `
+/753            0           0     0     644     12416     `
+/764            0           0     0     644     3680      `
+/788            0           0     0     644     22176     `
+/818            0           0     0     644     41784     `

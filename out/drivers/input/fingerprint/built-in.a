@@ -1,0 +1,9 @@
+!<thin>
+//                                              62        `
+fpc/mtk_spi.o/
+goodix/gf_spi_tee.o/
+goodix/gf_spi_factory.o/
+
+/0              0           0     0     644     18112     `
+/15             0           0     0     644     60624     `
+/36             0           0     0     644     712       `

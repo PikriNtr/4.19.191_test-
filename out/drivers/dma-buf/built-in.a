@@ -1,0 +1,14 @@
+!<thin>
+//                                              86        `
+dma-buf.o/
+dma-fence.o/
+dma-fence-array.o/
+reservation.o/
+seqno-fence.o/
+sync_file.o/
+/0              0           0     0     644     38600     `
+/11             0           0     0     644     36216     `
+/24             0           0     0     644     7424      `
+/43             0           0     0     644     17216     `
+/58             0           0     0     644     3544      `
+/73             0           0     0     644     11936     `

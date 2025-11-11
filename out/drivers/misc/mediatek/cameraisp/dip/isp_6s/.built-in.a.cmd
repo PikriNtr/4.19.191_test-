@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/cameraisp/dip/isp_6s/built-in.a :=  rm -f drivers/misc/mediatek/cameraisp/dip/isp_6s/built-in.a; aarch64-linux-gnu-ar rcSTPD drivers/misc/mediatek/cameraisp/dip/isp_6s/built-in.a drivers/misc/mediatek/cameraisp/dip/isp_6s/camera_dip.o

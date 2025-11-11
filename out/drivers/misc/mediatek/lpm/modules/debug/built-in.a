@@ -1,0 +1,51 @@
+!<thin>
+//                                              712       `
+common/mtk_dbg_fs_common.o/
+common/mtk_lpm_timer.o/
+common/mtk_lpm_pwr_gs.o/
+common/gs/v1/mtk_lpm_pwr_gs_common.o/
+common/gs/v1/mtk_lpm_pwr_gs_dump_clk.o/
+common/gs/v1/mtk_lpm_pwr_gs_dump_pmic.o/
+mt6781/mt6781_dbg.o/
+mt6781/mt6781_dbg_lpm_fs.o/
+mt6781/mt6781_dbg_lpm_rc_fs.o/
+mt6781/mt6781_dbg_spm_fs.o/
+mt6781/mt6781_logger.o/
+mt6781/mt6781_lpm_trace_event.o/
+mt6781/mtk_cpupm_dbg.o/
+mt6781/mtk_cpuidle_status.o/
+mt6781/mtk_cpuidle_cpc.o/
+mt6781/mtk_idle_procfs.o/
+mt6781/mtk_idle_procfs_state.o/
+mt6781/mtk_idle_procfs_cpc.o/
+mt6781/mtk_idle_procfs_profile.o/
+mt6781/mtk_idle_procfs_control.o/
+mt6781/mt6781_power_gs_compare.o/
+mt6781/mtk_power_gs_6366_array.o/
+mt6781/mtk_dcm_array.o/
+mt6781/mtk_cg_array.o/
+
+/0              0           0     0     644     9856      `
+/28             0           0     0     644     2360      `
+/52             0           0     0     644     2912      `
+/77             0           0     0     644     1272      `
+/115            0           0     0     644     5912      `
+/155            0           0     0     644     4536      `
+/196            0           0     0     644     2928      `
+/217            0           0     0     644     5224      `
+/245            0           0     0     644     14632     `
+/276            0           0     0     644     18944     `
+/304            0           0     0     644     32448     `
+/328            0           0     0     644     5424      `
+/361            0           0     0     644     6064      `
+/385            0           0     0     644     17704     `
+/414            0           0     0     644     6576      `
+/440            0           0     0     644     9240      `
+/466            0           0     0     644     12592     `
+/498            0           0     0     644     7224      `
+/528            0           0     0     644     9256      `
+/562            0           0     0     644     17584     `
+/596            0           0     0     644     3520      `
+/630            0           0     0     644     6528      `
+/664            0           0     0     644     4448      `
+/688            0           0     0     644     4472      `
